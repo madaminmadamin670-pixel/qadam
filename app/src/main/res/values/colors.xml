@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brick running track, turquoise tile, gilt finish line, chalk marks. The dark set is in values-night. -->
+<resources>
+    <color name="lapis">#2340B8</color>
+    <color name="lapis_deep">#19308F</color>
+    <color name="chalk">#F8FAFF</color>
+    <color name="gold">#FFC93C</color>
+    <color name="turquoise">#5FE0D3</color>
+    <color name="ghost">#AFC0FF</color>
+    <color name="ground">#F3F5FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#131A33</color>
+    <color name="ink2">#55607F</color>
+    <color name="line">#DCE1F0</color>
+    <color name="tile">#0B7A78</color>
+    <color name="on_tile">#FFFFFF</color>
+    <color name="accent">#2340B8</color>
+    <color name="danger">#B3243F</color>
+    <color name="bar_short">#B7C2EE</color>
+    <color name="award_lapis">#2340B8</color>
+    <color name="award_amber">#E8AC1B</color>
+    <color name="on_amber">#131A33</color>
+    <color name="award_tile">#0B7A78</color>
+    <color name="award_rose">#B23A62</color>
+    <color name="wall">#DFE4F2</color>
+    <color name="empty_tile">#FFFFFF</color>
+    <color name="empty_tile_line">#C2CAE0</color>
+    <color name="launcher_ground">#2340B8</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lapis">#172B7A</color>
+    <color name="lapis_deep">#0F1E59</color>
+    <color name="ground">#0C1120</color>
+    <color name="surface">#161D31</color>
+    <color name="ink">#E9EDFA</color>
+    <color name="ink2">#9CA7C6</color>
+    <color name="line">#28314C</color>
+    <color name="tile">#58C7BF</color>
+    <color name="on_tile">#08211F</color>
+    <color name="accent">#93A8FF</color>
+    <color name="danger">#FF9AA8</color>
+    <color name="bar_short">#35447F</color>
+    <color name="award_lapis">#4560D6</color>
+    <color name="award_amber">#D9A11C</color>
+    <color name="award_tile">#0F807D</color>
+    <color name="award_rose">#BF4A72</color>
+    <color name="wall">#111830</color>
+    <color name="empty_tile">#0C1120</color>
+    <color name="empty_tile_line">#36415F</color>
+</resources>

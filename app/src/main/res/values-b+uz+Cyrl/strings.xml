@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today">Бугун</string>
+    <string name="stats">Статистика</string>
+    <string name="awards">Ютуқлар</string>
+    <string name="profile">Профиль</string>
+    <string name="back">Орқага</string>
+    <string name="cancel">Бекор қилиш</string>
+    <string name="save">Сақлаш</string>
+    <string name="delete">Ўчириш</string>
+    <string name="share">Улашиш</string>
+    <string name="go_on">Давом этиш</string>
+    <string name="allow">Рухсат бериш</string>
+    <string name="later">Кейинроқ</string>
+    <string name="great">Зўр</string>
+    <string name="choose_language">Тилни танланг</string>
+    <string name="welcome_title">Ҳар қадам ҳисобда</string>
+    <string name="welcome_text">Кечаги ўзингиз билан пойга қилинг, ютуқлар йиғинг ва ҳар куни бироз кўпроқ юринг.</string>
+    <string name="welcome_back">Хуш келибсиз</string>
+    <string name="create_account">Ҳисоб очиш</string>
+    <string name="sign_in">Кириш</string>
+    <string name="with_google">Google орқали давом этиш</string>
+    <string name="as_guest">Меҳмон сифатида давом этиш</string>
+    <string name="have_account">Ҳисобим бор</string>
+    <string name="name">Исм</string>
+    <string name="email">Email</string>
+    <string name="password">Парол</string>
+    <string name="password_hint">Камида 8 та белги</string>
+    <string name="show_password">Паролни кўрсатиш</string>
+    <string name="hide_password">Паролни яшириш</string>
+    <string name="name_missing">Исмингизни ёзинг</string>
+    <string name="email_wrong">Email нотўғри ёзилган. Масалан: ism@gmail.com</string>
+    <string name="password_missing">Паролингизни киритинг</string>
+    <string name="password_short">Парол камида 8 та белгидан иборат бўлсин</string>
+    <string name="forgot_password">Паролни унутдингизми?</string>
+    <string name="reset_password">Паролни тиклаш</string>
+    <string name="send_link">Ҳаволани юбориш</string>
+    <string name="link_sent">Агар %s учун ҳисоб очилган бўлса, ҳавола юборилди. Spam папкасини ҳам текширинг.</string>
+    <string name="phone_only">Ҳисоб фақат шу телефонда сақланади</string>
+    <string name="problem_network">Интернет йўқ. Уланишни текшириб, қайта уриниб кўринг.</string>
+    <string name="problem_taken">Бу email билан ҳисоб очилган. Кириш бўлимидан фойдаланинг.</string>
+    <string name="problem_wrong">Email ёки парол нотўғри</string>
+    <string name="problem_many">Уринишлар кўпайиб кетди. Бир неча дақиқа кутинг.</string>
+    <string name="problem_disabled">Бу ҳисоб блокланган</string>
+    <string name="problem_expired">Қайтадан киринг</string>
+    <string name="problem_unavailable">Бу усул шу телефонда ишламайди</string>
+    <string name="problem_server">Сервер жавоб бермади. Бироздан кейин қайта уриниб кўринг.</string>
+    <string name="setup_title">Қадамингизни ўлчаймиз</string>
+    <string name="setup_text">Бўй ва вазн фақат масофа ва калорияни ҳисоблаш учун керак.</string>
+    <string name="setup_result">Қадамингиз тахминан %1$d см. %2$s қадам %3$s бўлади.</string>
+    <string name="height">Бўй</string>
+    <string name="weight">Вазн</string>
+    <string name="daily_goal">Кунлик мақсад</string>
+    <string name="permission_title">Қадам санашга рухсат беринг</string>
+    <string name="permission_steps">Жисмоний фаоллик</string>
+    <string name="permission_steps_text">Телефоннинг қадам сенсори фақат шу рухсат билан ишлайди.</string>
+    <string name="permission_notes">Билдиришномалар</string>
+    <string name="permission_notes_text">Бугунги қадамлар, янги ютуқлар ва кечки эслатмани кўрсатиб туради.</string>
+    <string name="finish_reached">Маррага етдингиз!</string>
+    <string name="finish_title">Марра!</string>
+    <string name="finish_text">Бугун %s қадам. Кунлик мақсад бажарилди.</string>
+    <string name="first_step">Биринчи қадамни ташланг</string>
+    <string name="even">Кечаги натижага тенг келдингиз</string>
+    <string name="yesterday_by_now">Кеча шу пайт %s</string>
+    <string name="usually">Одатда %s</string>
+    <string name="race_tomorrow">Эртага шу ерда бугунги натижа билан пойга бошланади</string>
+    <string name="change_goal">Мақсадни ўзгартириш</string>
+    <string name="goal_suggestion">Охирги икки ҳафтангизга қараб, сизга кунига %s қадам мос келади.</string>
+    <string name="take_goal">Мақсадни %s қилиш</string>
+    <string name="not_counting">Қадамлар саналмаяпти</string>
+    <string name="no_sensor">Бу телефонда ҳаракат сенсори йўқ, шунинг учун илова қадам санай олмайди.</string>
+    <string name="counting_paused">Санаш тўхтатилган</string>
+    <string name="count_again">Яна санаш</string>
+    <string name="hour_by_hour">Соатма-соат</string>
+    <string name="busiest_hour">Энг фаол пайт %s</string>
+    <string name="no_hours_yet">Бугун ҳали қадам йўқ</string>
+    <string name="start_walk">Юришни бошлаш</string>
+    <string name="walk_running">Юриш давом этмоқда</string>
+    <string name="walk_paused">Юриш паузада</string>
+    <string name="walk_over">Юриш тугади</string>
+    <string name="walk_too_short">Бу юриш сақлаш учун жуда қисқа.</string>
+    <string name="close_walk">Сақламай ёпиш</string>
+    <string name="pause">Пауза</string>
+    <string name="finish">Тугатиш</string>
+    <string name="walks">Юришлар</string>
+    <string name="no_walks">Ўзингиз бошлаган юришлар шу ерда кўринади.</string>
+    <string name="walk_card_title">Менинг юришим</string>
+    <string name="delete_walk">Юришни ўчириш</string>
+    <string name="delete_walk_question">Бу юриш ўчирилсинми?</string>
+    <string name="delete_walk_text">Қадамлар кунлик ҳисобда қолади.</string>
+    <string name="steps_word">Қадамлар</string>
+    <string name="moving_time">Вақт</string>
+    <string name="distance">Масофа</string>
+    <string name="pace">Суръат</string>
+    <string name="cadence">Қадам тезлиги</string>
+    <string name="calories">Калория</string>
+    <string name="week">Ҳафта</string>
+    <string name="month">Ой</string>
+    <string name="year">Йил</string>
+    <string name="earlier">Олдинги давр</string>
+    <string name="later_period">Кейинги давр</string>
+    <string name="per_day">кунига ўртача</string>
+    <string name="nothing_to_compare">Ҳали солиштирадиган давр йўқ</string>
+    <string name="same_as_before">Олдинги давр билан бир хил</string>
+    <string name="more_than_week">Олдинги ҳафтадан %d%% кўп</string>
+    <string name="less_than_week">Олдинги ҳафтадан %d%% кам</string>
+    <string name="more_than_month">Олдинги ойдан %d%% кўп</string>
+    <string name="less_than_month">Олдинги ойдан %d%% кам</string>
+    <string name="more_than_year">Олдинги йилдан %d%% кўп</string>
+    <string name="less_than_year">Олдинги йилдан %d%% кам</string>
+    <string name="no_steps_here">Бу даврда қадам йўқ</string>
+    <string name="goal_line">Узуқ чизиқ: %s қадамлик мақсад</string>
+    <string name="total_steps">Жами қадам</string>
+    <string name="active_time">Фаол вақт</string>
+    <string name="days_finished">Маррага етилган кунлар</string>
+    <string name="of_days">%2$d кундан %1$d</string>
+    <string name="best_day">Энг яхши кун</string>
+    <string name="distances_rounded">Масофалар тахминий.</string>
+    <string name="tiles_in_place">%2$d та кошиндан %1$d таси жойида</string>
+    <string name="tile_in_place">Жойида</string>
+    <string name="tile_missing">Ҳали олинмаган</string>
+    <string name="tile_since">Жойига қўйилган сана: %s</string>
+    <string name="tile_day">қадам</string>
+    <string name="tile_total">жами</string>
+    <string name="tile_minutes">дақиқа</string>
+    <string name="progress">%2$s дан %1$s</string>
+    <string name="progress_percent">%2$s%% дан %1$s%%</string>
+    <string name="progress_minutes">%2$s дақиқадан %1$s</string>
+    <string name="progress_km">%2$s км дан %1$s</string>
+    <string name="award_day">Бир кунда %s қадам</string>
+    <string name="award_total">Жами %s қадам</string>
+    <string name="award_first_walk">Биринчи юриш</string>
+    <string name="award_walk_hour">Бир соатлик юриш</string>
+    <string name="award_early">Эрталаб соат 7 гача 1 000 қадам</string>
+    <string name="award_evening">Кечқурун соат 21 дан кейин 1 000 қадам</string>
+    <string name="award_winner">Уч кун кетма-кет олдинги кундан ўзиш</string>
+    <string name="award_double">Бир кунда икки карра мақсад</string>
+    <string name="award_km">Жами %s км</string>
+    <string name="guest">Меҳмон</string>
+    <string name="guest_text">Ҳисоб очинг: телефон алмаштирсангиз ҳам қадамларингиз сақланиб қолади.</string>
+    <string name="guest_text_phone">Ҳисоб очинг: қадамларингиз ўз номингизда, шу телефондан фойдаланадиган бошқаларникидан алоҳида сақланади.</string>
+    <string name="change_name">Исмни ўзгартириш</string>
+    <string name="syncing">Булутга сақланмоқда…</string>
+    <string name="synced">Булутга сақланган, %s</string>
+    <string name="not_synced">Ҳали булутга сақланмаган</string>
+    <string name="sync_offline">Интернет йўқ. Кейинроқ сақланади.</string>
+    <string name="sync_failed">Булутга сақлаб бўлмади</string>
+    <string name="sync_now">Ҳозир сақлаш</string>
+    <string name="about_you">Сиз ҳақингизда</string>
+    <string name="counting">Санаш</string>
+    <string name="count_steps">Қадамларни санаш</string>
+    <string name="count_steps_about">Илова ёпиқ бўлса ҳам ишлайди</string>
+    <string name="battery">Фонда ишлашига рухсат</string>
+    <string name="battery_about">Баъзи телефонлар батареяни тежаш учун иловани тўхтатиб қўяди. Рўйхатдан Qadam иловасини топиб, тежашни ўчиринг.</string>
+    <string name="add_widget">Виджет қўшиш</string>
+    <string name="cannot_open">Бу телефонда бунинг учун илова йўқ</string>
+    <string name="reminders">Эслатмалар</string>
+    <string name="evening_reminder">Кечки эслатма</string>
+    <string name="evening_reminder_about">Фақат мақсадга етилмаган бўлса келади</string>
+    <string name="evening_reminder_daily">Кунига бир марта, сиз танлаган вақтда</string>
+    <string name="reminder_time">Эслатма вақти</string>
+    <string name="move_reminder">Ҳаракат эслатмаси</string>
+    <string name="move_reminder_about">Соат 10 дан 20 гача, бир соатда 250 қадамдан кам юрсангиз</string>
+    <string name="appearance">Кўриниш ва тил</string>
+    <string name="language">Тил</string>
+    <string name="theme">Кўриниш</string>
+    <string name="theme_system">Телефондагидек</string>
+    <string name="theme_light">Ёруғ</string>
+    <string name="theme_dark">Қоронғи</string>
+    <string name="units">Ўлчов бирлиги</string>
+    <string name="units_km">Километр</string>
+    <string name="units_miles">Мил</string>
+    <string name="data">Маълумотларингиз</string>
+    <string name="export">Маълумотларни юклаб олиш</string>
+    <string name="export_about">Барча кунлар CSV жадвалда</string>
+    <string name="exported">Жадвал сақланди</string>
+    <string name="not_exported">Жадвални сақлаб бўлмади</string>
+    <string name="privacy_policy">Махфийлик сиёсати</string>
+    <string name="licences">Очиқ код лицензиялари</string>
+    <string name="write_to_us">Бизга ёзиш</string>
+    <string name="contact_on_store">илованинг %s саҳифасидаги манзил</string>
+    <string name="backup_android">Android илова маълумотларининг нусхасини ўзингизнинг Google ҳисобингизда ҳам сақлаши мумкин</string>
+    <string name="backup_iphone">iPhone илова маълумотларининг нусхасини ўзингизнинг iCloud ҳисобингизда ҳам сақлаши мумкин</string>
+    <string name="sign_out">Ҳисобдан чиқиш</string>
+    <string name="sign_out_question">Ҳисобдан чиқасизми?</string>
+    <string name="sign_out_text">Қайта кирмагунингизча қадамлар саналмайди. Тарихингиз булутда ва шу телефонда қолади.</string>
+    <string name="sign_out_text_phone">Қайта кирмагунингизча қадамлар саналмайди. Тарихингиз шу телефонда қолади.</string>
+    <string name="delete_account">Ҳисобни ўчириш</string>
+    <string name="delete_account_question">Ҳисоб ўчирилсинми?</string>
+    <string name="delete_account_text">Ҳисоб, барча қадамлар, юришлар ва ютуқлар бутунлай ўчирилади. Тасдиқлаш учун паролингизни киритинг.</string>
+    <string name="delete_with_google">Google орқали тасдиқлаб ўчириш</string>
+    <string name="delete_everything">Барча маълумотни ўчириш</string>
+    <string name="delete_everything_question">Барча маълумот ўчирилсинми?</string>
+    <string name="delete_everything_text">Шу телефондаги барча қадамлар, юришлар ва ютуқлар бутунлай ўчирилади.</string>
+    <string name="version">Версия %s</string>
+    <string name="channel_steps">Бугунги қадамлар</string>
+    <string name="channel_cheer">Мақсад ва ютуқлар</string>
+    <string name="channel_remind">Эслатмалар</string>
+    <string name="move_title">Туриб юринг</string>
+    <string name="move_text">Оёқни ёзиш учун 250 қадам етади.</string>
+    <string name="remind_title">Бугунги мақсадга етдингизми?</string>
+    <string name="remind_look">Қадамни очинг ва финишгача қанча қолганини кўринг.</string>
+    <string name="widget_about">Бугунги қадамлар, кечаги натижа ва мақсад</string>
+    <string name="widget_closed">Санашни бошлаш учун иловани очинг</string>
+    <string name="unit_km">км</string>
+    <string name="unit_mi">мил</string>
+    <string name="unit_cm">см</string>
+    <string name="unit_kg">кг</string>
+    <string name="unit_kcal">ккал</string>
+    <string name="unit_steps">қадам</string>
+    <string name="pace_unit">дақ/%s</string>
+    <string name="cadence_unit">қадам/дақ</string>
+    <string name="minutes">%d дақ</string>
+    <string name="hours_minutes">%1$d соат %2$02d дақ</string>
+
+    <string name="date_day_month">%1$d %2$s</string>
+    <string name="date_day_title">%1$s, %2$s</string>
+    <string name="date_full">%1$s, %2$d</string>
+    <string name="date_month">%1$s, %2$d</string>
+    <string name="am">ТО</string>
+    <string name="pm">ТК</string>
+    <plurals name="steps">
+        <item quantity="one">%s қадам</item>
+        <item quantity="other">%s қадам</item>
+    </plurals>
+    <plurals name="steps_word">
+        <item quantity="one">қадам</item>
+        <item quantity="other">қадам</item>
+    </plurals>
+    <plurals name="of_steps">
+        <item quantity="one">%s қадамдан</item>
+        <item quantity="other">%s қадамдан</item>
+    </plurals>
+    <plurals name="to_finish">
+        <item quantity="one">Маррагача %s қадам</item>
+        <item quantity="other">Маррагача %s қадам</item>
+    </plurals>
+    <plurals name="ahead">
+        <item quantity="one">Кечагидан %s қадам олдиндасиз</item>
+        <item quantity="other">Кечагидан %s қадам олдиндасиз</item>
+    </plurals>
+    <plurals name="behind">
+        <item quantity="one">Кечагидан %s қадам ортдасиз</item>
+        <item quantity="other">Кечагидан %s қадам ортдасиз</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d кун</item>
+        <item quantity="other">%d кун</item>
+    </plurals>
+    <plurals name="streak_spoken">
+        <item quantity="one">%d кун кетма-кет маррага етдингиз</item>
+        <item quantity="other">%d кун кетма-кет маррага етдингиз</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">дақиқа</item>
+        <item quantity="other">дақиқа</item>
+    </plurals>
+    <plurals name="remind_text">
+        <item quantity="one">Тахминан %d дақиқа юриш кифоя.</item>
+        <item quantity="other">Тахминан %d дақиқа юриш кифоя.</item>
+    </plurals>
+    <plurals name="share_text">
+        <item quantity="one">Бугун %s қадам юрдим.</item>
+        <item quantity="other">Бугун %s қадам юрдим.</item>
+    </plurals>
+    <plurals name="share_walk_text">
+        <item quantity="one">Юришим: %1$s қадам, %2$s.</item>
+        <item quantity="other">Юришим: %1$s қадам, %2$s.</item>
+    </plurals>
+    <plurals name="new_tiles">
+        <item quantity="one">%d та янги кошин!</item>
+        <item quantity="other">%d та янги кошин!</item>
+    </plurals>
+    <plurals name="tile_streak">
+        <item quantity="one">кун</item>
+        <item quantity="other">кун</item>
+    </plurals>
+    <plurals name="tile_walks">
+        <item quantity="one">юриш</item>
+        <item quantity="other">юриш</item>
+    </plurals>
+    <plurals name="award_streak">
+        <item quantity="one">%d кун кетма-кет маррага етиш</item>
+        <item quantity="other">%d кун кетма-кет маррага етиш</item>
+    </plurals>
+    <plurals name="award_walks">
+        <item quantity="one">%d та юриш</item>
+        <item quantity="other">%d та юриш</item>
+    </plurals>
+
+    <string-array name="weekdays">
+        <item>Ду</item>
+        <item>Се</item>
+        <item>Чо</item>
+        <item>Па</item>
+        <item>Жу</item>
+        <item>Ша</item>
+        <item>Як</item>
+    </string-array>
+    <string-array name="months_short">
+        <item>Я</item>
+        <item>Ф</item>
+        <item>М</item>
+        <item>А</item>
+        <item>М</item>
+        <item>И</item>
+        <item>И</item>
+        <item>А</item>
+        <item>С</item>
+        <item>О</item>
+        <item>Н</item>
+        <item>Д</item>
+    </string-array>
+    <string-array name="weekday_names">
+        <item>душанба</item>
+        <item>сешанба</item>
+        <item>чоршанба</item>
+        <item>пайшанба</item>
+        <item>жума</item>
+        <item>шанба</item>
+        <item>якшанба</item>
+    </string-array>
+    <!-- Alone, as in "December 2026". -->
+    <string-array name="month_names">
+        <item>январ</item>
+        <item>феврал</item>
+        <item>март</item>
+        <item>апрел</item>
+        <item>май</item>
+        <item>июн</item>
+        <item>июл</item>
+        <item>август</item>
+        <item>сентябр</item>
+        <item>октябр</item>
+        <item>ноябр</item>
+        <item>декабр</item>
+    </string-array>
+    <!-- With a day, as in "December 27". -->
+    <string-array name="month_names_of">
+        <item>январ</item>
+        <item>феврал</item>
+        <item>март</item>
+        <item>апрел</item>
+        <item>май</item>
+        <item>июн</item>
+        <item>июл</item>
+        <item>август</item>
+        <item>сентябр</item>
+        <item>октябр</item>
+        <item>ноябр</item>
+        <item>декабр</item>
+    </string-array>
+</resources>

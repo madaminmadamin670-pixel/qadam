@@ -1,0 +1,30 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid)
+        && request.resource.data.keys().hasOnly(['name', 'height', 'weight', 'goal', 'changedAt', 'awards'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80
+        && request.resource.data.height is int
+        && request.resource.data.weight is int
+        && request.resource.data.goal is int
+        && request.resource.data.changedAt is int
+        && request.resource.data.awards is map && request.resource.data.awards.size() <= 100;
+
+      match /months/{month} {
+        allow read, delete: if owner(uid);
+        allow create, update: if owner(uid)
+          && month.matches('^[0-9]{4}-[0-9]{2}$')
+          && request.resource.data.keys().hasOnly(['days', 'walks'])
+          && request.resource.data.days is map && request.resource.data.days.size() <= 31
+          && request.resource.data.walks is map && request.resource.data.walks.size() <= 1000;
+      }
+    }
+  }
+}

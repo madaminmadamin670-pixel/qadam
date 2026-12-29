@@ -1,0 +1,102 @@
+{
+  "uz": {
+    "policy": "Maxfiylik siyosati",
+    "title": "Qadam hisobini oʻchirish",
+    "what": "Hisob bilan birga ismingiz, email manzilingiz, boʻy va vazn, barcha qadamlar, yurishlar va yutuqlar serverdan darhol oʻchiriladi. Google oʻz zaxira nusxalarini 180 kun ichida yoʻq qiladi. Hech narsa saqlab qolinmaydi va buni ortga qaytarib boʻlmaydi.",
+    "phoneOnly": "Ilovaning bu versiyasida hisob va barcha maʼlumotlar faqat telefoningizda saqlanadi, serverda hech narsa yoʻq. Shuning uchun ular telefonning oʻzida oʻchiriladi.",
+    "here": "Shu yerda oʻchirish",
+    "email": "Email",
+    "password": "Parol",
+    "button": "Hisobni oʻchirish",
+    "busy": "Oʻchirilmoqda…",
+    "sure": "Hisob va barcha maʼlumotlar butunlay oʻchirilsinmi?",
+    "done": "Hisob oʻchirildi. Ilova telefoningizda qolgan boʻlsa, undagi nusxa Profil → Hisobni oʻchirish orqali yoki ilovani olib tashlash bilan yoʻqoladi.",
+    "wrong": "Email yoki parol notoʻgʻri.",
+    "wait": "Urinishlar koʻpayib ketdi. Bir necha daqiqa kuting.",
+    "offline": "Serverga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.",
+    "failed": "Hisobni oʻchirib boʻlmadi. Birozdan keyin qayta urinib koʻring.",
+    "google": "Google orqali kirgan boʻlsangiz, shu tugma bilan tasdiqlang:",
+    "inApp": "Ilovada oʻchirish",
+    "steps": [
+      "Qadam ilovasini oching.",
+      "Profil boʻlimiga oʻting.",
+      "“Hisobni oʻchirish” tugmasini bosing va tasdiqlang."
+    ],
+    "questions": "Savollar uchun:"
+  },
+  "uz-Cyrl": {
+    "policy": "Махфийлик сиёсати",
+    "title": "Qadam ҳисобини ўчириш",
+    "what": "Ҳисоб билан бирга исмингиз, email манзилингиз, бўй ва вазн, барча қадамлар, юришлар ва ютуқлар сервердан дарҳол ўчирилади. Google ўз захира нусхаларини 180 кун ичида йўқ қилади. Ҳеч нарса сақлаб қолинмайди ва буни ортга қайтариб бўлмайди.",
+    "phoneOnly": "Илованинг бу версиясида ҳисоб ва барча маълумотлар фақат телефонингизда сақланади, серверда ҳеч нарса йўқ. Шунинг учун улар телефоннинг ўзида ўчирилади.",
+    "here": "Шу ерда ўчириш",
+    "email": "Email",
+    "password": "Парол",
+    "button": "Ҳисобни ўчириш",
+    "busy": "Ўчирилмоқда…",
+    "sure": "Ҳисоб ва барча маълумотлар бутунлай ўчирилсинми?",
+    "done": "Ҳисоб ўчирилди. Илова телефонингизда қолган бўлса, ундаги нусха Профиль → Ҳисобни ўчириш орқали ёки иловани олиб ташлаш билан йўқолади.",
+    "wrong": "Email ёки парол нотўғри.",
+    "wait": "Уринишлар кўпайиб кетди. Бир неча дақиқа кутинг.",
+    "offline": "Серверга уланиб бўлмади. Интернетни текшириб, қайта уриниб кўринг.",
+    "failed": "Ҳисобни ўчириб бўлмади. Бироздан кейин қайта уриниб кўринг.",
+    "google": "Google орқали кирган бўлсангиз, шу тугма билан тасдиқланг:",
+    "inApp": "Иловада ўчириш",
+    "steps": [
+      "Qadam иловасини очинг.",
+      "Профиль бўлимига ўтинг.",
+      "“Ҳисобни ўчириш” тугмасини босинг ва тасдиқланг."
+    ],
+    "questions": "Саволлар учун:"
+  },
+  "ru": {
+    "policy": "Политика конфиденциальности",
+    "title": "Удаление аккаунта Qadam",
+    "what": "Вместе с аккаунтом с сервера сразу удаляются ваше имя, адрес почты, рост и вес, все шаги, прогулки и награды. Резервные копии Google стирает в течение 180 дней. Ничего не сохраняется, и отменить это нельзя.",
+    "phoneOnly": "В этой версии приложения аккаунт и все данные хранятся только на вашем телефоне, на сервере ничего нет. Поэтому удаляются они на самом телефоне.",
+    "here": "Удалить здесь",
+    "email": "Email",
+    "password": "Пароль",
+    "button": "Удалить аккаунт",
+    "busy": "Удаляем…",
+    "sure": "Удалить аккаунт и все данные навсегда?",
+    "done": "Аккаунт удалён. Если приложение ещё установлено, копия на телефоне исчезнет после «Профиль → Удалить аккаунт» или удаления приложения.",
+    "wrong": "Неверный email или пароль.",
+    "wait": "Слишком много попыток. Подождите несколько минут.",
+    "offline": "Не удалось связаться с сервером. Проверьте интернет и попробуйте снова.",
+    "failed": "Не удалось удалить аккаунт. Попробуйте чуть позже.",
+    "google": "Если вы входили через Google, подтвердите этой кнопкой:",
+    "inApp": "Удалить в приложении",
+    "steps": [
+      "Откройте приложение Qadam.",
+      "Перейдите в раздел «Профиль».",
+      "Нажмите «Удалить аккаунт» и подтвердите."
+    ],
+    "questions": "Вопросы:"
+  },
+  "en": {
+    "policy": "Privacy policy",
+    "title": "Delete your Qadam account",
+    "what": "Your name, email address, height and weight, all steps, walks and awards are deleted from the server at once, together with the account. Google clears its backup copies within 180 days. Nothing is kept, and this cannot be undone.",
+    "phoneOnly": "In this version of the app the account and all data are kept only on your phone and nothing is on a server, so they are deleted on the phone itself.",
+    "here": "Delete it here",
+    "email": "Email",
+    "password": "Password",
+    "button": "Delete the account",
+    "busy": "Deleting…",
+    "sure": "Delete the account and all data for good?",
+    "done": "The account is deleted. If the app is still installed, the copy on the phone goes away with Profile → Delete the account, or when you remove the app.",
+    "wrong": "The email or the password is wrong.",
+    "wait": "Too many attempts. Wait a few minutes.",
+    "offline": "Could not reach the server. Check the connection and try again.",
+    "failed": "Could not delete the account. Try again a little later.",
+    "google": "If you signed in with Google, confirm with this button:",
+    "inApp": "Delete it in the app",
+    "steps": [
+      "Open the Qadam app.",
+      "Go to Profile.",
+      "Tap “Delete the account” and confirm."
+    ],
+    "questions": "Questions:"
+  }
+}

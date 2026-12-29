@@ -1,0 +1,58 @@
+# iPhone ilovasini GitHub'ning Mac kompyuterida yig'adi. Natija "natija" branch'iga tushadi:
+# Qadam.ipa (telefonga o'rnatiladi), rasmlar/ (har sahifaning simulyatordagi surati), logs/ (nima xato ketgani).
+name: iPhone
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['iosApp/**', 'shared/**', 'core/**', 'buildSrc/**', 'gradle/**', 'gradle.properties', 'app/src/main/res/**', '.github/workflows/iphone.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iphone
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - uses: actions/cache@v6
+        with:
+          path: ~/.konan
+          key: konan-${{ hashFiles('gradle/libs.versions.toml') }}
+      - name: More memory for the compiler
+        run: mkdir -p ~/.gradle && echo 'org.gradle.jvmargs=-Xmx5g -Dfile.encoding=UTF-8' >> ~/.gradle/gradle.properties
+
+      - name: Build for the simulator
+        run: sh iosApp/xcode.sh simulator -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 17' build
+      - name: Pictures of every page
+        run: PHONE='iPhone 17' sh iosApp/pictures.sh build/xcode/Build/Products/Debug-iphonesimulator/Qadam.app natija/rasmlar
+
+      # Without a paid account nobody can sign it here. Sideloadly signs it with the Apple ID of whoever installs it.
+      - name: Build for the iPhone
+        run: |
+          sh iosApp/xcode.sh iphone -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO build
+          mkdir -p build/ipa/Payload
+          cp -R build/xcode/Build/Products/Release-iphoneos/Qadam.app build/ipa/Payload/
+          codesign --force --sign - --entitlements iosApp/Widget/Widget.entitlements build/ipa/Payload/Qadam.app/PlugIns/QadamWidget.appex
+          codesign --force --sign - --entitlements iosApp/Qadam/Qadam.entitlements build/ipa/Payload/Qadam.app
+          cd build/ipa && zip -qry "$GITHUB_WORKSPACE/natija/Qadam.ipa" Payload && ls -l "$GITHUB_WORKSPACE/natija"
+      - name: Tests
+        run: mkdir -p build/logs && sh ./gradlew :core:iosSimulatorArm64Test > build/logs/tests.log 2>&1 || { tail -60 build/logs/tests.log; exit 1; }
+
+      - name: Keep the results
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+          STATE: ${{ job.status }}
+        run: sh iosApp/results.sh

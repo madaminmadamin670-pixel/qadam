@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/shortcut_walk"
+        android:shortcutId="walk"
+        android:shortcutShortLabel="@string/start_walk">
+        <intent
+            android:action="uz.qadam.app.WALK"
+            android:targetClass="uz.qadam.app.MainActivity"
+            android:targetPackage="uz.qadam.app" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,24 @@
+Qadam counts your steps all day, also while the app is closed. A ring of tiles shows how close you are to today’s goal, and two marks inside it show where you were yesterday at this hour and where you are on a usual day. Get ahead of yesterday and turn the whole ring gold.
+
+WHAT THE APP DOES
+• Counts steps with the phone's sensor, without GPS
+• Distance, calories and active time based on your height and weight
+• A daily goal, with a suggestion that fits you
+• Walks with a stopwatch, pace and cadence
+• Statistics for the week, month and year, compared with the period before
+• Awards: tiles that build up a wall
+• A home screen widget
+• An evening reminder and a reminder to move
+• A picture of your day to share
+• All your data as a CSV table
+• Light and dark looks, kilometres and miles
+
+NOTHING EXTRA
+There are no ads and no purchases. The app does not ask for your location. Create an account or use the app as a guest, and delete your data in the app whenever you want.
+
+LANGUAGES
+Uzbek (Latin and Cyrillic), Russian and English. You can change the language inside the app.
+
+Oʻzbekcha: Qadam ilovasi kun boʻyi qadamlaringizni sanaydi, kechagi natijangiz bilan poyga qildiradi va yutuqlar beradi. Ilova toʻliq oʻzbek tilida ishlaydi.
+
+Distance and calories are estimates. The app is not a medical device.

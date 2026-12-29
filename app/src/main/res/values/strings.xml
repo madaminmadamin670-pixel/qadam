@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Qadam</string>
+
+    <string name="today">Today</string>
+    <string name="stats">Stats</string>
+    <string name="awards">Awards</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="go_on">Continue</string>
+    <string name="allow">Allow</string>
+    <string name="later">Later</string>
+    <string name="great">Great</string>
+    <string name="choose_language">Choose a language</string>
+    <string name="welcome_title">Every step counts</string>
+    <string name="welcome_text">Race the you of yesterday, earn awards and walk a little more every day.</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="create_account">Create account</string>
+    <string name="sign_in">Sign in</string>
+    <string name="with_google">Continue with Google</string>
+    <string name="as_guest">Continue as a guest</string>
+    <string name="have_account">I have an account</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="password_hint">At least 8 characters</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="name_missing">Enter your name</string>
+    <string name="email_wrong">Check the address. For example: name@gmail.com</string>
+    <string name="password_missing">Enter your password</string>
+    <string name="password_short">The password needs at least 8 characters</string>
+    <string name="forgot_password">Forgot the password?</string>
+    <string name="reset_password">Reset password</string>
+    <string name="send_link">Send the link</string>
+    <string name="link_sent">If there is an account for %s, a link is on its way. Check the spam folder too.</string>
+    <string name="phone_only">The account is kept on this phone only</string>
+    <string name="problem_network">No internet. Check the connection and try again.</string>
+    <string name="problem_taken">This email already has an account. Sign in instead.</string>
+    <string name="problem_wrong">The email or the password is wrong</string>
+    <string name="problem_many">Too many attempts. Wait a few minutes.</string>
+    <string name="problem_disabled">This account is blocked</string>
+    <string name="problem_expired">Sign in again</string>
+    <string name="problem_unavailable">This does not work on this phone</string>
+    <string name="problem_server">The server did not answer. Try again a little later.</string>
+    <string name="setup_title">Let’s measure your step</string>
+    <string name="setup_text">Height and weight are used only to work out distance and calories.</string>
+    <string name="setup_result">Your step is about %1$d cm long, so %2$s steps make %3$s.</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="daily_goal">Daily goal</string>
+    <string name="permission_title">Let Qadam count your steps</string>
+    <string name="permission_steps">Physical activity</string>
+    <string name="permission_steps_text">The phone’s step sensor works only with this permission.</string>
+    <string name="permission_notes">Notifications</string>
+    <string name="permission_notes_text">They show today’s steps, new awards and the evening reminder.</string>
+    <string name="finish_reached">You crossed the finish line!</string>
+    <string name="finish_title">Finish!</string>
+    <string name="finish_text">%s steps today. The goal is reached.</string>
+    <string name="first_step">Take the first step</string>
+    <string name="even">Neck and neck with yesterday</string>
+    <string name="yesterday_by_now">Yesterday by now %s</string>
+    <string name="usually">Usually %s</string>
+    <string name="race_tomorrow">The race with today’s result starts here tomorrow</string>
+    <string name="change_goal">Change the goal</string>
+    <string name="goal_suggestion">Judging by your last two weeks, %s steps a day would suit you.</string>
+    <string name="take_goal">Set the goal to %s</string>
+    <string name="not_counting">Steps are not being counted</string>
+    <string name="no_sensor">This phone has no motion sensor, so the app cannot count steps on it.</string>
+    <string name="counting_paused">Counting is paused</string>
+    <string name="count_again">Count again</string>
+    <string name="hour_by_hour">Hour by hour</string>
+    <string name="busiest_hour">Busiest time %s</string>
+    <string name="no_hours_yet">No steps yet today</string>
+    <string name="start_walk">Start a walk</string>
+    <string name="walk_running">Walk in progress</string>
+    <string name="walk_paused">Walk paused</string>
+    <string name="walk_over">Walk finished</string>
+    <string name="walk_too_short">This walk is too short to save.</string>
+    <string name="close_walk">Close without saving</string>
+    <string name="pause">Pause</string>
+    <string name="finish">Finish</string>
+    <string name="walks">Walks</string>
+    <string name="no_walks">Walks you start yourself appear here.</string>
+    <string name="walk_card_title">My walk</string>
+    <string name="delete_walk">Delete the walk</string>
+    <string name="delete_walk_question">Delete this walk?</string>
+    <string name="delete_walk_text">The steps stay in the total of the day.</string>
+    <string name="steps_word">Steps</string>
+    <string name="moving_time">Time</string>
+    <string name="distance">Distance</string>
+    <string name="pace">Pace</string>
+    <string name="cadence">Cadence</string>
+    <string name="calories">Calories</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="earlier">Previous period</string>
+    <string name="later_period">Next period</string>
+    <string name="per_day">a day on average</string>
+    <string name="nothing_to_compare">Nothing to compare with yet</string>
+    <string name="same_as_before">The same as the period before</string>
+    <string name="more_than_week">%d%% more than the week before</string>
+    <string name="less_than_week">%d%% less than the week before</string>
+    <string name="more_than_month">%d%% more than the month before</string>
+    <string name="less_than_month">%d%% less than the month before</string>
+    <string name="more_than_year">%d%% more than the year before</string>
+    <string name="less_than_year">%d%% less than the year before</string>
+    <string name="no_steps_here">No steps in this period</string>
+    <string name="goal_line">Dashed line: the goal of %s steps</string>
+    <string name="total_steps">Total steps</string>
+    <string name="active_time">Active time</string>
+    <string name="days_finished">Days with the goal reached</string>
+    <string name="of_days">%1$d of %2$d</string>
+    <string name="best_day">Best day</string>
+    <string name="distances_rounded">Distances are approximate.</string>
+    <string name="tiles_in_place">%1$d of %2$d tiles in place</string>
+    <string name="tile_in_place">In place</string>
+    <string name="tile_missing">Not earned yet</string>
+    <string name="tile_since">In place since %s</string>
+    <string name="tile_day">steps</string>
+    <string name="tile_total">in total</string>
+    <string name="tile_minutes">minutes</string>
+    <string name="progress">%1$s of %2$s</string>
+    <string name="progress_percent">%1$s%% of %2$s%%</string>
+    <string name="progress_minutes">%1$s of %2$s minutes</string>
+    <string name="progress_km">%1$s of %2$s km</string>
+    <string name="award_day">%s steps in one day</string>
+    <string name="award_total">%s steps in total</string>
+    <string name="award_first_walk">First walk</string>
+    <string name="award_walk_hour">A walk of one hour</string>
+    <string name="award_early">1,000 steps before 7 a.m.</string>
+    <string name="award_evening">1,000 steps after 9 p.m.</string>
+    <string name="award_winner">Better than the day before, three days in a row</string>
+    <string name="award_double">Twice the goal in one day</string>
+    <string name="award_km">%s km in total</string>
+    <string name="guest">Guest</string>
+    <string name="guest_text">Create an account, and your steps will be safe even if you change phones.</string>
+    <string name="guest_text_phone">Create an account, and your steps are kept under your name, apart from other people who use this phone.</string>
+    <string name="change_name">Change the name</string>
+    <string name="syncing">Saving to the cloud…</string>
+    <string name="synced">Saved to the cloud, %s</string>
+    <string name="not_synced">Not in the cloud yet</string>
+    <string name="sync_offline">No internet. It will be saved later.</string>
+    <string name="sync_failed">Could not save to the cloud</string>
+    <string name="sync_now">Save now</string>
+    <string name="about_you">About you</string>
+    <string name="counting">Counting</string>
+    <string name="count_steps">Count steps</string>
+    <string name="count_steps_about">Also while the app is closed</string>
+    <string name="battery">Allow work in the background</string>
+    <string name="battery_about">Some phones stop apps to save the battery. Find Qadam in the list and turn the saving off.</string>
+    <string name="add_widget">Add the widget</string>
+    <string name="cannot_open">This phone has no app for that</string>
+    <string name="reminders">Reminders</string>
+    <string name="evening_reminder">Evening reminder</string>
+    <string name="evening_reminder_about">Only when the goal is not reached yet</string>
+    <string name="evening_reminder_daily">Once a day, at the time you choose</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="move_reminder">Reminder to move</string>
+    <string name="move_reminder_about">From 10:00 to 20:00, after an hour with fewer than 250 steps</string>
+    <string name="appearance">Look and language</string>
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">Same as the phone</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="units">Units</string>
+    <string name="units_km">Kilometres</string>
+    <string name="units_miles">Miles</string>
+    <string name="data">Your data</string>
+    <string name="export">Download the data</string>
+    <string name="export_about">All days in a CSV table</string>
+    <string name="exported">The table is saved</string>
+    <string name="not_exported">Could not save the table</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="licences">Open-source licences</string>
+    <string name="write_to_us">Write to us</string>
+    <string name="contact_on_store">the contact address on the app’s %s page</string>
+    <string name="backup_android">Android may also keep a copy of the app’s data in your own Google account</string>
+    <string name="backup_iphone">your iPhone may also keep a copy of the app’s data in your own iCloud</string>
+    <string name="sign_out">Sign out</string>
+    <string name="sign_out_question">Sign out?</string>
+    <string name="sign_out_text">Steps are not counted until you sign in again. Your history stays in the cloud and on this phone.</string>
+    <string name="sign_out_text_phone">Steps are not counted until you sign in again. Your history stays on this phone.</string>
+    <string name="delete_account">Delete the account</string>
+    <string name="delete_account_question">Delete the account?</string>
+    <string name="delete_account_text">The account with all steps, walks and awards is deleted for good. Enter your password to confirm.</string>
+    <string name="delete_with_google">Confirm with Google and delete</string>
+    <string name="delete_everything">Delete all data</string>
+    <string name="delete_everything_question">Delete all data?</string>
+    <string name="delete_everything_text">All steps, walks and awards on this phone are deleted for good.</string>
+    <string name="version">Version %s</string>
+    <string name="channel_steps">Steps today</string>
+    <string name="channel_cheer">Goals and awards</string>
+    <string name="channel_remind">Reminders</string>
+    <string name="move_title">Time for a few steps</string>
+    <string name="move_text">250 steps are enough to stretch your legs.</string>
+    <string name="remind_title">Did you reach today’s goal?</string>
+    <string name="remind_look">Open Qadam and see how far the finish is.</string>
+    <string name="widget_about">Today’s steps, yesterday and the goal</string>
+    <string name="widget_closed">Open the app to start counting</string>
+    <string name="unit_km">km</string>
+    <string name="unit_mi">mi</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_kcal">kcal</string>
+    <string name="unit_steps">steps</string>
+    <string name="pace_unit">min/%s</string>
+    <string name="cadence_unit">steps/min</string>
+    <string name="minutes">%d min</string>
+    <string name="hours_minutes">%1$d h %2$02d min</string>
+
+    <string name="date_day_month">%2$s %1$d</string>
+    <string name="date_day_title">%1$s, %2$s</string>
+    <string name="date_full">%1$s, %2$d</string>
+    <string name="date_month">%1$s %2$d</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <plurals name="steps">
+        <item quantity="one">%s step</item>
+        <item quantity="other">%s steps</item>
+    </plurals>
+    <plurals name="steps_word">
+        <item quantity="one">step</item>
+        <item quantity="other">steps</item>
+    </plurals>
+    <plurals name="of_steps">
+        <item quantity="one">of %s step</item>
+        <item quantity="other">of %s steps</item>
+    </plurals>
+    <plurals name="to_finish">
+        <item quantity="one">%s step to the finish</item>
+        <item quantity="other">%s steps to the finish</item>
+    </plurals>
+    <plurals name="ahead">
+        <item quantity="one">%s step ahead of yesterday</item>
+        <item quantity="other">%s steps ahead of yesterday</item>
+    </plurals>
+    <plurals name="behind">
+        <item quantity="one">%s step behind yesterday</item>
+        <item quantity="other">%s steps behind yesterday</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="streak_spoken">
+        <item quantity="one">Goal reached %d day in a row</item>
+        <item quantity="other">Goal reached %d days in a row</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">minute</item>
+        <item quantity="other">minutes</item>
+    </plurals>
+    <plurals name="remind_text">
+        <item quantity="one">About %d minute of walking is enough.</item>
+        <item quantity="other">About %d minutes of walking are enough.</item>
+    </plurals>
+    <plurals name="share_text">
+        <item quantity="one">I walked %s step today.</item>
+        <item quantity="other">I walked %s steps today.</item>
+    </plurals>
+    <plurals name="share_walk_text">
+        <item quantity="one">My walk: %1$s step, %2$s.</item>
+        <item quantity="other">My walk: %1$s steps, %2$s.</item>
+    </plurals>
+    <plurals name="new_tiles">
+        <item quantity="one">%d new tile!</item>
+        <item quantity="other">%d new tiles!</item>
+    </plurals>
+    <plurals name="tile_streak">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+    <plurals name="tile_walks">
+        <item quantity="one">walk</item>
+        <item quantity="other">walks</item>
+    </plurals>
+    <plurals name="award_streak">
+        <item quantity="one">Goal reached %d day in a row</item>
+        <item quantity="other">Goal reached %d days in a row</item>
+    </plurals>
+    <plurals name="award_walks">
+        <item quantity="one">%d walk</item>
+        <item quantity="other">%d walks</item>
+    </plurals>
+
+    <string-array name="weekdays">
+        <item>Mo</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>Su</item>
+    </string-array>
+    <string-array name="months_short">
+        <item>J</item>
+        <item>F</item>
+        <item>M</item>
+        <item>A</item>
+        <item>M</item>
+        <item>J</item>
+        <item>J</item>
+        <item>A</item>
+        <item>S</item>
+        <item>O</item>
+        <item>N</item>
+        <item>D</item>
+    </string-array>
+    <string-array name="weekday_names">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <!-- Alone, as in "December 2026". -->
+    <string-array name="month_names">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <!-- With a day, as in "December 27". -->
+    <string-array name="month_names_of">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>

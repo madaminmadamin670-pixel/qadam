@@ -1,0 +1,6 @@
+// Versiya app/build.gradle.kts dagi bilan bir xil bo'lsin. Har yangi yuklashda CURRENT_PROJECT_VERSION bittaga oshiriladi.
+MARKETING_VERSION = 2.1
+CURRENT_PROJECT_VERSION = 3
+APP_ID = uz.qadam.app
+// developer.apple.com > Membership > Team ID (10 ta belgi). Bo'sh bo'lsa, Xcode'da Signing & Capabilities orqali tanlanadi.
+TEAM_ID =

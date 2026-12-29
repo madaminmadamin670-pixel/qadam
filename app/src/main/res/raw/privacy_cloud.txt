@@ -1,0 +1,43 @@
+This policy explains what data the Qadam step counter uses, why it needs it and how you can delete it. Last changed on 27 December 2026.
+
+# What the app uses
+
+Steps. The phone’s motion sensor reports your steps. The app keeps the number of steps for every hour and day, your daily goal, the walks you start yourself (when they began and ended, how long you moved, how many steps) and the awards you earned.
+
+Height and weight. You enter them yourself. They are used only to estimate distance and calories.
+
+Account. Your name, email address and password. The password goes over an encrypted connection to Google Firebase Authentication; the app itself does not keep it. If you sign in with Google, the app receives your name and email address from Google.
+
+The app does not use your location, contacts, camera, microphone or advertising identifier. It has no ads and no tracking.
+
+# Where the data is kept
+
+On your phone and, if you have an account, in Google Firebase (Authentication and Cloud Firestore), so that you can get your history back on another phone. Data travels only over an encrypted connection. The server gives your records to your account only.
+
+If you continue as a guest, the app sends nothing to the server.
+
+If backup is turned on in the settings of your phone, {backup}.
+
+# Who else gets the data
+
+Nobody. We do not sell the data, do not pass it on and do not use it for advertising. Google stores it for us as our service provider; to protect accounts, its sign-in service also keeps the IP address of each sign-in for a few weeks. A picture or a table leaves the app only when you share or save it yourself.
+
+# How to delete the data
+
+Profile, then “Delete the account”: the account and all its data are deleted from the phone and from the server at once; Google clears its backup copies within 180 days. A guest finds “Delete all data” in the same place. You can also delete the account without the app, on the web page that is linked from the app’s {store} page. Signing out deletes nothing.
+
+# Permissions
+
+Physical activity (Motion & Fitness on an iPhone): without it the phone does not let the app count steps. Notifications: they show today’s steps, new awards and reminders. You can take back both in the settings of the phone.
+
+# Children
+
+The app is not made for children under 13, and we do not knowingly collect their data.
+
+# Changes
+
+When this policy changes, the new text appears here with a new date.
+
+# Contact
+
+Questions about your data: {contact}.

@@ -1,0 +1,45 @@
+@font-face { font-family: Fira; src: url(fira.ttf); font-weight: 800; font-display: swap }
+@font-face { font-family: Onest; src: url(onest.ttf); font-weight: 400 700; font-display: swap }
+
+:root {
+  --lapis: #2340b8; --lapis-deep: #19308f; --chalk: #f8faff;
+  --ground: #f3f5fb; --surface: #fff; --ink: #131a33; --ink2: #55607f; --line: #c2cae0; --tile: #0b7a78; --on-tile: #fff; --danger: #b3243f;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --lapis: #172b7a; --lapis-deep: #0f1e59;
+    --ground: #0c1120; --surface: #161d31; --ink: #e9edfa; --ink2: #9ca7c6; --line: #36415f; --tile: #58c7bf; --on-tile: #08211f; --danger: #ff9aa8;
+  }
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1.0625rem/1.6 Onest, system-ui, sans-serif }
+
+/* Three running lanes */
+header {
+  color: var(--chalk); padding: 1.25rem max(1.25rem, calc(50vw - 21rem)) 1.75rem;
+  background: linear-gradient(transparent calc(100% - .75rem), var(--lapis-deep) 0) var(--lapis);
+}
+.brand { display: flex; align-items: center; gap: .75rem; margin: 0; font: 800 2rem/1 Fira, sans-serif }
+.brand img { border-radius: 10px }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .75rem }
+nav a { color: inherit; padding: .5rem 0; text-decoration: none; border-bottom: 3px solid transparent }
+nav a[aria-current] { border-color: #ffc93c }
+
+main { max-width: 42rem; margin: 0 auto; padding: 1rem 1.25rem 4rem }
+h1, h2 { font-family: Fira, sans-serif; font-weight: 800; line-height: 1.1; text-wrap: balance }
+h1 { font-size: clamp(1.75rem, 10vw, 2.75rem); margin: 1.5rem 0 1rem }
+h2 { font-size: 1.625rem; margin: 2.25rem 0 .5rem }
+section { scroll-margin-top: 100vh }
+p, ol { margin: 0 0 1rem }
+ol { padding-left: 1.5rem }
+main a { color: var(--tile) }
+
+form { display: grid; gap: 1rem; max-width: 24rem; margin: 1rem 0 1.5rem }
+label { display: grid; gap: .375rem; color: var(--ink2) }
+input { font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: .8rem 1rem; width: 100% }
+button { font: 600 1.0625rem Onest, sans-serif; color: #fff; background: #b3243f; border: 0; border-radius: 999px; padding: 1rem; cursor: pointer }
+button:disabled { opacity: .6; cursor: progress }
+:focus-visible { outline: 3px solid var(--tile); outline-offset: 2px }
+.problem { color: var(--danger); font-weight: 600; margin: 0 }
+.done { background: var(--tile); color: var(--on-tile); font-weight: 600; border-radius: 16px; padding: 1rem 1.25rem; outline: none }

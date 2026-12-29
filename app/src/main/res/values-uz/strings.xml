@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today">Bugun</string>
+    <string name="stats">Statistika</string>
+    <string name="awards">Yutuqlar</string>
+    <string name="profile">Profil</string>
+    <string name="back">Orqaga</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="save">Saqlash</string>
+    <string name="delete">Oʻchirish</string>
+    <string name="share">Ulashish</string>
+    <string name="go_on">Davom etish</string>
+    <string name="allow">Ruxsat berish</string>
+    <string name="later">Keyinroq</string>
+    <string name="great">Zoʻr</string>
+    <string name="choose_language">Tilni tanlang</string>
+    <string name="welcome_title">Har qadam hisobda</string>
+    <string name="welcome_text">Kechagi oʻzingiz bilan poyga qiling, yutuqlar yigʻing va har kuni biroz koʻproq yuring.</string>
+    <string name="welcome_back">Xush kelibsiz</string>
+    <string name="create_account">Hisob ochish</string>
+    <string name="sign_in">Kirish</string>
+    <string name="with_google">Google orqali davom etish</string>
+    <string name="as_guest">Mehmon sifatida davom etish</string>
+    <string name="have_account">Hisobim bor</string>
+    <string name="name">Ism</string>
+    <string name="email">Email</string>
+    <string name="password">Parol</string>
+    <string name="password_hint">Kamida 8 ta belgi</string>
+    <string name="show_password">Parolni koʻrsatish</string>
+    <string name="hide_password">Parolni yashirish</string>
+    <string name="name_missing">Ismingizni yozing</string>
+    <string name="email_wrong">Email notoʻgʻri yozilgan. Masalan: ism@gmail.com</string>
+    <string name="password_missing">Parolingizni kiriting</string>
+    <string name="password_short">Parol kamida 8 ta belgidan iborat boʻlsin</string>
+    <string name="forgot_password">Parolni unutdingizmi?</string>
+    <string name="reset_password">Parolni tiklash</string>
+    <string name="send_link">Havolani yuborish</string>
+    <string name="link_sent">Agar %s uchun hisob ochilgan boʻlsa, havola yuborildi. Spam papkasini ham tekshiring.</string>
+    <string name="phone_only">Hisob faqat shu telefonda saqlanadi</string>
+    <string name="problem_network">Internet yoʻq. Ulanishni tekshirib, qayta urinib koʻring.</string>
+    <string name="problem_taken">Bu email bilan hisob ochilgan. Kirish boʻlimidan foydalaning.</string>
+    <string name="problem_wrong">Email yoki parol notoʻgʻri</string>
+    <string name="problem_many">Urinishlar koʻpayib ketdi. Bir necha daqiqa kuting.</string>
+    <string name="problem_disabled">Bu hisob bloklangan</string>
+    <string name="problem_expired">Qaytadan kiring</string>
+    <string name="problem_unavailable">Bu usul shu telefonda ishlamaydi</string>
+    <string name="problem_server">Server javob bermadi. Birozdan keyin qayta urinib koʻring.</string>
+    <string name="setup_title">Qadamingizni oʻlchaymiz</string>
+    <string name="setup_text">Boʻy va vazn faqat masofa va kaloriyani hisoblash uchun kerak.</string>
+    <string name="setup_result">Qadamingiz taxminan %1$d sm. %2$s qadam %3$s boʻladi.</string>
+    <string name="height">Boʻy</string>
+    <string name="weight">Vazn</string>
+    <string name="daily_goal">Kunlik maqsad</string>
+    <string name="permission_title">Qadam sanashga ruxsat bering</string>
+    <string name="permission_steps">Jismoniy faollik</string>
+    <string name="permission_steps_text">Telefonning qadam sensori faqat shu ruxsat bilan ishlaydi.</string>
+    <string name="permission_notes">Bildirishnomalar</string>
+    <string name="permission_notes_text">Bugungi qadamlar, yangi yutuqlar va kechki eslatmani koʻrsatib turadi.</string>
+    <string name="finish_reached">Marraga yetdingiz!</string>
+    <string name="finish_title">Marra!</string>
+    <string name="finish_text">Bugun %s qadam. Kunlik maqsad bajarildi.</string>
+    <string name="first_step">Birinchi qadamni tashlang</string>
+    <string name="even">Kechagi natijaga teng keldingiz</string>
+    <string name="yesterday_by_now">Kecha shu payt %s</string>
+    <string name="usually">Odatda %s</string>
+    <string name="race_tomorrow">Ertaga shu yerda bugungi natija bilan poyga boshlanadi</string>
+    <string name="change_goal">Maqsadni oʻzgartirish</string>
+    <string name="goal_suggestion">Oxirgi ikki haftangizga qarab, sizga kuniga %s qadam mos keladi.</string>
+    <string name="take_goal">Maqsadni %s qilish</string>
+    <string name="not_counting">Qadamlar sanalmayapti</string>
+    <string name="no_sensor">Bu telefonda harakat sensori yoʻq, shuning uchun ilova qadam sanay olmaydi.</string>
+    <string name="counting_paused">Sanash toʻxtatilgan</string>
+    <string name="count_again">Yana sanash</string>
+    <string name="hour_by_hour">Soatma-soat</string>
+    <string name="busiest_hour">Eng faol payt %s</string>
+    <string name="no_hours_yet">Bugun hali qadam yoʻq</string>
+    <string name="start_walk">Yurishni boshlash</string>
+    <string name="walk_running">Yurish davom etmoqda</string>
+    <string name="walk_paused">Yurish pauzada</string>
+    <string name="walk_over">Yurish tugadi</string>
+    <string name="walk_too_short">Bu yurish saqlash uchun juda qisqa.</string>
+    <string name="close_walk">Saqlamay yopish</string>
+    <string name="pause">Pauza</string>
+    <string name="finish">Tugatish</string>
+    <string name="walks">Yurishlar</string>
+    <string name="no_walks">Oʻzingiz boshlagan yurishlar shu yerda koʻrinadi.</string>
+    <string name="walk_card_title">Mening yurishim</string>
+    <string name="delete_walk">Yurishni oʻchirish</string>
+    <string name="delete_walk_question">Bu yurish oʻchirilsinmi?</string>
+    <string name="delete_walk_text">Qadamlar kunlik hisobda qoladi.</string>
+    <string name="steps_word">Qadamlar</string>
+    <string name="moving_time">Vaqt</string>
+    <string name="distance">Masofa</string>
+    <string name="pace">Surʼat</string>
+    <string name="cadence">Qadam tezligi</string>
+    <string name="calories">Kaloriya</string>
+    <string name="week">Hafta</string>
+    <string name="month">Oy</string>
+    <string name="year">Yil</string>
+    <string name="earlier">Oldingi davr</string>
+    <string name="later_period">Keyingi davr</string>
+    <string name="per_day">kuniga oʻrtacha</string>
+    <string name="nothing_to_compare">Hali solishtiradigan davr yoʻq</string>
+    <string name="same_as_before">Oldingi davr bilan bir xil</string>
+    <string name="more_than_week">Oldingi haftadan %d%% koʻp</string>
+    <string name="less_than_week">Oldingi haftadan %d%% kam</string>
+    <string name="more_than_month">Oldingi oydan %d%% koʻp</string>
+    <string name="less_than_month">Oldingi oydan %d%% kam</string>
+    <string name="more_than_year">Oldingi yildan %d%% koʻp</string>
+    <string name="less_than_year">Oldingi yildan %d%% kam</string>
+    <string name="no_steps_here">Bu davrda qadam yoʻq</string>
+    <string name="goal_line">Uzuq chiziq: %s qadamlik maqsad</string>
+    <string name="total_steps">Jami qadam</string>
+    <string name="active_time">Faol vaqt</string>
+    <string name="days_finished">Marraga yetilgan kunlar</string>
+    <string name="of_days">%2$d kundan %1$d</string>
+    <string name="best_day">Eng yaxshi kun</string>
+    <string name="distances_rounded">Masofalar taxminiy.</string>
+    <string name="tiles_in_place">%2$d ta koshindan %1$d tasi joyida</string>
+    <string name="tile_in_place">Joyida</string>
+    <string name="tile_missing">Hali olinmagan</string>
+    <string name="tile_since">Joyiga qoʻyilgan sana: %s</string>
+    <string name="tile_day">qadam</string>
+    <string name="tile_total">jami</string>
+    <string name="tile_minutes">daqiqa</string>
+    <string name="progress">%2$s dan %1$s</string>
+    <string name="progress_percent">%2$s%% dan %1$s%%</string>
+    <string name="progress_minutes">%2$s daqiqadan %1$s</string>
+    <string name="progress_km">%2$s km dan %1$s</string>
+    <string name="award_day">Bir kunda %s qadam</string>
+    <string name="award_total">Jami %s qadam</string>
+    <string name="award_first_walk">Birinchi yurish</string>
+    <string name="award_walk_hour">Bir soatlik yurish</string>
+    <string name="award_early">Ertalab soat 7 gacha 1 000 qadam</string>
+    <string name="award_evening">Kechqurun soat 21 dan keyin 1 000 qadam</string>
+    <string name="award_winner">Uch kun ketma-ket oldingi kundan oʻzish</string>
+    <string name="award_double">Bir kunda ikki karra maqsad</string>
+    <string name="award_km">Jami %s km</string>
+    <string name="guest">Mehmon</string>
+    <string name="guest_text">Hisob oching: telefon almashtirsangiz ham qadamlaringiz saqlanib qoladi.</string>
+    <string name="guest_text_phone">Hisob oching: qadamlaringiz oʻz nomingizda, shu telefondan foydalanadigan boshqalarnikidan alohida saqlanadi.</string>
+    <string name="change_name">Ismni oʻzgartirish</string>
+    <string name="syncing">Bulutga saqlanmoqda…</string>
+    <string name="synced">Bulutga saqlangan, %s</string>
+    <string name="not_synced">Hali bulutga saqlanmagan</string>
+    <string name="sync_offline">Internet yoʻq. Keyinroq saqlanadi.</string>
+    <string name="sync_failed">Bulutga saqlab boʻlmadi</string>
+    <string name="sync_now">Hozir saqlash</string>
+    <string name="about_you">Siz haqingizda</string>
+    <string name="counting">Sanash</string>
+    <string name="count_steps">Qadamlarni sanash</string>
+    <string name="count_steps_about">Ilova yopiq boʻlsa ham ishlaydi</string>
+    <string name="battery">Fonda ishlashiga ruxsat</string>
+    <string name="battery_about">Baʼzi telefonlar batareyani tejash uchun ilovani toʻxtatib qoʻyadi. Roʻyxatdan Qadam ilovasini topib, tejashni oʻchiring.</string>
+    <string name="add_widget">Vidjet qoʻshish</string>
+    <string name="cannot_open">Bu telefonda buning uchun ilova yoʻq</string>
+    <string name="reminders">Eslatmalar</string>
+    <string name="evening_reminder">Kechki eslatma</string>
+    <string name="evening_reminder_about">Faqat maqsadga yetilmagan boʻlsa keladi</string>
+    <string name="evening_reminder_daily">Kuniga bir marta, siz tanlagan vaqtda</string>
+    <string name="reminder_time">Eslatma vaqti</string>
+    <string name="move_reminder">Harakat eslatmasi</string>
+    <string name="move_reminder_about">Soat 10 dan 20 gacha, bir soatda 250 qadamdan kam yursangiz</string>
+    <string name="appearance">Koʻrinish va til</string>
+    <string name="language">Til</string>
+    <string name="theme">Koʻrinish</string>
+    <string name="theme_system">Telefondagidek</string>
+    <string name="theme_light">Yorugʻ</string>
+    <string name="theme_dark">Qorongʻi</string>
+    <string name="units">Oʻlchov birligi</string>
+    <string name="units_km">Kilometr</string>
+    <string name="units_miles">Mil</string>
+    <string name="data">Maʼlumotlaringiz</string>
+    <string name="export">Maʼlumotlarni yuklab olish</string>
+    <string name="export_about">Barcha kunlar CSV jadvalda</string>
+    <string name="exported">Jadval saqlandi</string>
+    <string name="not_exported">Jadvalni saqlab boʻlmadi</string>
+    <string name="privacy_policy">Maxfiylik siyosati</string>
+    <string name="licences">Ochiq kod litsenziyalari</string>
+    <string name="write_to_us">Bizga yozish</string>
+    <string name="contact_on_store">ilovaning %s sahifasidagi manzil</string>
+    <string name="backup_android">Android ilova maʼlumotlarining nusxasini oʻzingizning Google hisobingizda ham saqlashi mumkin</string>
+    <string name="backup_iphone">iPhone ilova maʼlumotlarining nusxasini oʻzingizning iCloud hisobingizda ham saqlashi mumkin</string>
+    <string name="sign_out">Hisobdan chiqish</string>
+    <string name="sign_out_question">Hisobdan chiqasizmi?</string>
+    <string name="sign_out_text">Qayta kirmaguningizcha qadamlar sanalmaydi. Tarixingiz bulutda va shu telefonda qoladi.</string>
+    <string name="sign_out_text_phone">Qayta kirmaguningizcha qadamlar sanalmaydi. Tarixingiz shu telefonda qoladi.</string>
+    <string name="delete_account">Hisobni oʻchirish</string>
+    <string name="delete_account_question">Hisob oʻchirilsinmi?</string>
+    <string name="delete_account_text">Hisob, barcha qadamlar, yurishlar va yutuqlar butunlay oʻchiriladi. Tasdiqlash uchun parolingizni kiriting.</string>
+    <string name="delete_with_google">Google orqali tasdiqlab oʻchirish</string>
+    <string name="delete_everything">Barcha maʼlumotni oʻchirish</string>
+    <string name="delete_everything_question">Barcha maʼlumot oʻchirilsinmi?</string>
+    <string name="delete_everything_text">Shu telefondagi barcha qadamlar, yurishlar va yutuqlar butunlay oʻchiriladi.</string>
+    <string name="version">Versiya %s</string>
+    <string name="channel_steps">Bugungi qadamlar</string>
+    <string name="channel_cheer">Maqsad va yutuqlar</string>
+    <string name="channel_remind">Eslatmalar</string>
+    <string name="move_title">Turib yuring</string>
+    <string name="move_text">Oyoqni yozish uchun 250 qadam yetadi.</string>
+    <string name="remind_title">Bugungi maqsadga yetdingizmi?</string>
+    <string name="remind_look">Qadamni oching va finishgacha qancha qolganini koʻring.</string>
+    <string name="widget_about">Bugungi qadamlar, kechagi natija va maqsad</string>
+    <string name="widget_closed">Sanashni boshlash uchun ilovani oching</string>
+    <string name="unit_km">km</string>
+    <string name="unit_mi">mil</string>
+    <string name="unit_cm">sm</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_kcal">kkal</string>
+    <string name="unit_steps">qadam</string>
+    <string name="pace_unit">daq/%s</string>
+    <string name="cadence_unit">qadam/daq</string>
+    <string name="minutes">%d daq</string>
+    <string name="hours_minutes">%1$d soat %2$02d daq</string>
+
+    <string name="date_day_month">%1$d-%2$s</string>
+    <string name="date_day_title">%1$s, %2$s</string>
+    <string name="date_full">%1$s, %2$d</string>
+    <string name="date_month">%1$s, %2$d</string>
+    <string name="am">TO</string>
+    <string name="pm">TK</string>
+    <plurals name="steps">
+        <item quantity="one">%s qadam</item>
+        <item quantity="other">%s qadam</item>
+    </plurals>
+    <plurals name="steps_word">
+        <item quantity="one">qadam</item>
+        <item quantity="other">qadam</item>
+    </plurals>
+    <plurals name="of_steps">
+        <item quantity="one">%s qadamdan</item>
+        <item quantity="other">%s qadamdan</item>
+    </plurals>
+    <plurals name="to_finish">
+        <item quantity="one">Marragacha %s qadam</item>
+        <item quantity="other">Marragacha %s qadam</item>
+    </plurals>
+    <plurals name="ahead">
+        <item quantity="one">Kechagidan %s qadam oldindasiz</item>
+        <item quantity="other">Kechagidan %s qadam oldindasiz</item>
+    </plurals>
+    <plurals name="behind">
+        <item quantity="one">Kechagidan %s qadam ortdasiz</item>
+        <item quantity="other">Kechagidan %s qadam ortdasiz</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="streak_spoken">
+        <item quantity="one">%d kun ketma-ket marraga yetdingiz</item>
+        <item quantity="other">%d kun ketma-ket marraga yetdingiz</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">daqiqa</item>
+        <item quantity="other">daqiqa</item>
+    </plurals>
+    <plurals name="remind_text">
+        <item quantity="one">Taxminan %d daqiqa yurish kifoya.</item>
+        <item quantity="other">Taxminan %d daqiqa yurish kifoya.</item>
+    </plurals>
+    <plurals name="share_text">
+        <item quantity="one">Bugun %s qadam yurdim.</item>
+        <item quantity="other">Bugun %s qadam yurdim.</item>
+    </plurals>
+    <plurals name="share_walk_text">
+        <item quantity="one">Yurishim: %1$s qadam, %2$s.</item>
+        <item quantity="other">Yurishim: %1$s qadam, %2$s.</item>
+    </plurals>
+    <plurals name="new_tiles">
+        <item quantity="one">%d ta yangi koshin!</item>
+        <item quantity="other">%d ta yangi koshin!</item>
+    </plurals>
+    <plurals name="tile_streak">
+        <item quantity="one">kun</item>
+        <item quantity="other">kun</item>
+    </plurals>
+    <plurals name="tile_walks">
+        <item quantity="one">yurish</item>
+        <item quantity="other">yurish</item>
+    </plurals>
+    <plurals name="award_streak">
+        <item quantity="one">%d kun ketma-ket marraga yetish</item>
+        <item quantity="other">%d kun ketma-ket marraga yetish</item>
+    </plurals>
+    <plurals name="award_walks">
+        <item quantity="one">%d ta yurish</item>
+        <item quantity="other">%d ta yurish</item>
+    </plurals>
+
+    <string-array name="weekdays">
+        <item>Du</item>
+        <item>Se</item>
+        <item>Ch</item>
+        <item>Pa</item>
+        <item>Ju</item>
+        <item>Sh</item>
+        <item>Ya</item>
+    </string-array>
+    <string-array name="months_short">
+        <item>Y</item>
+        <item>F</item>
+        <item>M</item>
+        <item>A</item>
+        <item>M</item>
+        <item>I</item>
+        <item>I</item>
+        <item>A</item>
+        <item>S</item>
+        <item>O</item>
+        <item>N</item>
+        <item>D</item>
+    </string-array>
+    <string-array name="weekday_names">
+        <item>dushanba</item>
+        <item>seshanba</item>
+        <item>chorshanba</item>
+        <item>payshanba</item>
+        <item>juma</item>
+        <item>shanba</item>
+        <item>yakshanba</item>
+    </string-array>
+    <!-- Alone, as in "December 2026". -->
+    <string-array name="month_names">
+        <item>yanvar</item>
+        <item>fevral</item>
+        <item>mart</item>
+        <item>aprel</item>
+        <item>may</item>
+        <item>iyun</item>
+        <item>iyul</item>
+        <item>avgust</item>
+        <item>sentabr</item>
+        <item>oktabr</item>
+        <item>noyabr</item>
+        <item>dekabr</item>
+    </string-array>
+    <!-- With a day, as in "December 27". -->
+    <string-array name="month_names_of">
+        <item>yanvar</item>
+        <item>fevral</item>
+        <item>mart</item>
+        <item>aprel</item>
+        <item>may</item>
+        <item>iyun</item>
+        <item>iyul</item>
+        <item>avgust</item>
+        <item>sentabr</item>
+        <item>oktabr</item>
+        <item>noyabr</item>
+        <item>dekabr</item>
+    </string-array>
+</resources>

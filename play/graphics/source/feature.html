@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(../../../app/src/main/res/font/fira_extrabold.ttf);font-weight:800}
+@font-face{font-family:O;src:url(../../../app/src/main/res/font/onest.ttf);font-weight:400 700}
+body{margin:0;width:1024px;height:500px;background:#2340b8;color:#f8faff;position:relative;overflow:hidden}
+h1{position:absolute;left:72px;top:96px;margin:0;font:800 150px/1 F;letter-spacing:-1px}
+p{position:absolute;left:76px;top:262px;margin:0;width:400px;font:500 30px/1.32 O}
+svg{position:absolute;left:0;top:0}
+</style><h1>Qadam</h1><p></p>
+<svg id="t" width="1024" height="500" viewBox="0 0 1024 500"></svg>
+<script src="ring.js"></script>
+<script>
+document.querySelector('p').textContent=new URLSearchParams(location.search).get('s');
+document.getElementById('t').innerHTML=ring(770,250,430,.86,.7,.6);
+</script>

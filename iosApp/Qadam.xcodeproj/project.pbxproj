@@ -1,0 +1,481 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0318BDBD1B1074C1352A6856 /* fira_extrabold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 811D4E05D1393D3C390EFC61 /* fira_extrabold.ttf */; };
+		3E991F677A8B51BC0F735052 /* fira_extrabold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 811D4E05D1393D3C390EFC61 /* fira_extrabold.ttf */; };
+		4485FF38A35C201E1175C76B /* QadamWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 15D48F4E72F846B7B83C9917 /* QadamWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		45CD323E4D185D05B2A1A9D5 /* fira_bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 77C86FCE048F9C202B4DC0DB /* fira_bold.ttf */; };
+		47CF8D5BFB392F3963EB967C /* onest.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 935C545646561339695D2A37 /* onest.ttf */; };
+		A356A9D304098C4F67FE3BB5 /* onest.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 935C545646561339695D2A37 /* onest.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DB3C0BF9216F29CE940CD9E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D5D0581A01C27C759BC3080A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CAB9E43F4A153707E0D3C228;
+			remoteInfo = Widget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2D87164EC534496F64B413CF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4485FF38A35C201E1175C76B /* QadamWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		15D48F4E72F846B7B83C9917 /* QadamWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QadamWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		77C86FCE048F9C202B4DC0DB /* fira_bold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = fira_bold.ttf; sourceTree = "<group>"; };
+		811D4E05D1393D3C390EFC61 /* fira_extrabold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = fira_extrabold.ttf; sourceTree = "<group>"; };
+		935C545646561339695D2A37 /* onest.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = onest.ttf; sourceTree = "<group>"; };
+		DA8F75DDF2C0EF6EF68E426B /* Qadam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Qadam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E02923ACB054C019C4322741 /* Config.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7287716C6A2A68DD2458E955 /* Exceptions for "Widget" folder in "Widget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CAB9E43F4A153707E0D3C228 /* Widget */;
+		};
+		8110B2B055E897BF64CA7A07 /* Exceptions for "Qadam" folder in "Qadam" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 50D6F992595F6F5D359E05F1 /* Qadam */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6B09588DEF7FF97D3BD8DC70 /* Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7287716C6A2A68DD2458E955 /* Exceptions for "Widget" folder in "Widget" target */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		A3EC65110020D12B5326FD38 /* Qadam */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8110B2B055E897BF64CA7A07 /* Exceptions for "Qadam" folder in "Qadam" target */,
+			);
+			path = Qadam;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1E20343D61F653044667B63F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		554E72033A71930191092840 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6D054D1EDDF262D1E6E62018 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DA8F75DDF2C0EF6EF68E426B /* Qadam.app */,
+				15D48F4E72F846B7B83C9917 /* QadamWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		70163715E39BDA6EE7476A9A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7BD69CA11B6CAFD6C9B0BFD3 = {
+			isa = PBXGroup;
+			children = (
+				6B09588DEF7FF97D3BD8DC70 /* Widget */,
+				A3EC65110020D12B5326FD38 /* Qadam */,
+				6D054D1EDDF262D1E6E62018 /* Products */,
+				70163715E39BDA6EE7476A9A /* Frameworks */,
+				E02923ACB054C019C4322741 /* Config.xcconfig */,
+				D463F0F4BF0F148D702FA4F1 /* Fonts */,
+			);
+			sourceTree = "<group>";
+		};
+		D463F0F4BF0F148D702FA4F1 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				77C86FCE048F9C202B4DC0DB /* fira_bold.ttf */,
+				811D4E05D1393D3C390EFC61 /* fira_extrabold.ttf */,
+				935C545646561339695D2A37 /* onest.ttf */,
+			);
+			name = Fonts;
+			path = ../app/src/main/res/font;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		50D6F992595F6F5D359E05F1 /* Qadam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E05DF01EEE338073D8B673D3 /* Build configuration list for PBXNativeTarget "Qadam" */;
+			buildPhases = (
+				65F4F9E21C62783B36841A8D /* Compile Kotlin */,
+				07DC63949CAC75EF17C06030 /* Sources */,
+				554E72033A71930191092840 /* Frameworks */,
+				59A4E07F702606E2DA9E8630 /* Resources */,
+				2D87164EC534496F64B413CF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E4F5C87F9D03CDA9ADEA428 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A3EC65110020D12B5326FD38 /* Qadam */,
+			);
+			name = Qadam;
+			productName = Qadam;
+			productReference = DA8F75DDF2C0EF6EF68E426B /* Qadam.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CAB9E43F4A153707E0D3C228 /* Widget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 047239514726C00BFA5CA7A9 /* Build configuration list for PBXNativeTarget "Widget" */;
+			buildPhases = (
+				B9A8D93A4B41AF7C269F6AFA /* Sources */,
+				1E20343D61F653044667B63F /* Frameworks */,
+				009684D03885D9B912981E7A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6B09588DEF7FF97D3BD8DC70 /* Widget */,
+			);
+			name = Widget;
+			productName = Widget;
+			productReference = 15D48F4E72F846B7B83C9917 /* QadamWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D5D0581A01C27C759BC3080A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 2AC07E9EF53CCDC1C86647A2 /* Build configuration list for PBXProject "Qadam" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+				uz,
+				"uz-Cyrl",
+			);
+			mainGroup = 7BD69CA11B6CAFD6C9B0BFD3;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 6D054D1EDDF262D1E6E62018 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				50D6F992595F6F5D359E05F1 /* Qadam */,
+				CAB9E43F4A153707E0D3C228 /* Widget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		009684D03885D9B912981E7A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E991F677A8B51BC0F735052 /* fira_extrabold.ttf in Resources */,
+				47CF8D5BFB392F3963EB967C /* onest.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59A4E07F702606E2DA9E8630 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45CD323E4D185D05B2A1A9D5 /* fira_bold.ttf in Resources */,
+				0318BDBD1B1074C1352A6856 /* fira_extrabold.ttf in Resources */,
+				A356A9D304098C4F67FE3BB5 /* onest.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		65F4F9E21C62783B36841A8D /* Compile Kotlin */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Compile Kotlin";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n  exit 0\nfi\ncd \"$SRCROOT/..\"\nsh ./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		07DC63949CAC75EF17C06030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9A8D93A4B41AF7C269F6AFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6E4F5C87F9D03CDA9ADEA428 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Widget;
+			target = CAB9E43F4A153707E0D3C228 /* Widget */;
+			targetProxy = DB3C0BF9216F29CE940CD9E9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D94E9C2A71DE11783805918 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID).widget";
+				PRODUCT_NAME = QadamWidget;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		2443DE35AF51641CF901267F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Qadam/Qadam.entitlements;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				INFOPLIST_FILE = Qadam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+					"-framework",
+					BackgroundTasks,
+					"-framework",
+					CoreMotion,
+					"-framework",
+					Security,
+					"-framework",
+					UserNotifications,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID)";
+				PRODUCT_NAME = Qadam;
+			};
+			name = Debug;
+		};
+		3B683B2E79EEB6B55C8A7F80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID).widget";
+				PRODUCT_NAME = QadamWidget;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		6DDD63D5726C48602D13E932 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E02923ACB054C019C4322741 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(TEAM_ID)";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CCC880A1B956CD07431057B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Qadam/Qadam.entitlements;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				INFOPLIST_FILE = Qadam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+					"-framework",
+					BackgroundTasks,
+					"-framework",
+					CoreMotion,
+					"-framework",
+					Security,
+					"-framework",
+					UserNotifications,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID)";
+				PRODUCT_NAME = Qadam;
+			};
+			name = Release;
+		};
+		E7DDF793712B0F3E2C3CCBDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E02923ACB054C019C4322741 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(TEAM_ID)";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		047239514726C00BFA5CA7A9 /* Build configuration list for PBXNativeTarget "Widget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D94E9C2A71DE11783805918 /* Debug */,
+				3B683B2E79EEB6B55C8A7F80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2AC07E9EF53CCDC1C86647A2 /* Build configuration list for PBXProject "Qadam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7DDF793712B0F3E2C3CCBDC /* Debug */,
+				6DDD63D5726C48602D13E932 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E05DF01EEE338073D8B673D3 /* Build configuration list for PBXNativeTarget "Qadam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2443DE35AF51641CF901267F /* Debug */,
+				CCC880A1B956CD07431057B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D5D0581A01C27C759BC3080A /* Project object */;
+}

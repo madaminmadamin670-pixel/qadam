@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+*-debug.log
+xcuserdata/
+*.ipa
+node_modules/
+play/site/dist/
+/natija/

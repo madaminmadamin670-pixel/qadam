@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today">Сегодня</string>
+    <string name="stats">Статистика</string>
+    <string name="awards">Награды</string>
+    <string name="profile">Профиль</string>
+    <string name="back">Назад</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+    <string name="go_on">Продолжить</string>
+    <string name="allow">Разрешить</string>
+    <string name="later">Позже</string>
+    <string name="great">Отлично</string>
+    <string name="choose_language">Выберите язык</string>
+    <string name="welcome_title">Каждый шаг на\u00A0счету</string>
+    <string name="welcome_text">Соревнуйтесь с\u00A0собой вчерашним, собирайте награды и\u00A0каждый день проходите чуть больше.</string>
+    <string name="welcome_back">С возвращением</string>
+    <string name="create_account">Создать аккаунт</string>
+    <string name="sign_in">Войти</string>
+    <string name="with_google">Продолжить с Google</string>
+    <string name="as_guest">Продолжить как гость</string>
+    <string name="have_account">У меня есть аккаунт</string>
+    <string name="name">Имя</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="password_hint">Не меньше 8 символов</string>
+    <string name="show_password">Показать пароль</string>
+    <string name="hide_password">Скрыть пароль</string>
+    <string name="name_missing">Введите имя</string>
+    <string name="email_wrong">Проверьте адрес. Например: name@gmail.com</string>
+    <string name="password_missing">Введите пароль</string>
+    <string name="password_short">В пароле должно быть не меньше 8 символов</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="reset_password">Восстановить пароль</string>
+    <string name="send_link">Отправить ссылку</string>
+    <string name="link_sent">Если для %s есть аккаунт, ссылка уже отправлена. Проверьте и папку «Спам».</string>
+    <string name="phone_only">Аккаунт хранится только на этом телефоне</string>
+    <string name="problem_network">Нет интернета. Проверьте подключение и попробуйте снова.</string>
+    <string name="problem_taken">Для этого адреса уже есть аккаунт. Войдите в него.</string>
+    <string name="problem_wrong">Неверный email или пароль</string>
+    <string name="problem_many">Слишком много попыток. Подождите несколько минут.</string>
+    <string name="problem_disabled">Этот аккаунт заблокирован</string>
+    <string name="problem_expired">Войдите снова</string>
+    <string name="problem_unavailable">На этом телефоне этот способ не работает</string>
+    <string name="problem_server">Сервер не ответил. Попробуйте чуть позже.</string>
+    <string name="setup_title">Измерим ваш шаг</string>
+    <string name="setup_text">Рост и вес нужны только для расчёта расстояния и калорий.</string>
+    <string name="setup_result">Ваш шаг около %1$d см, поэтому %2$s шагов – это %3$s.</string>
+    <string name="height">Рост</string>
+    <string name="weight">Вес</string>
+    <string name="daily_goal">Цель на день</string>
+    <string name="permission_title">Разрешите считать шаги</string>
+    <string name="permission_steps">Физическая активность</string>
+    <string name="permission_steps_text">Датчик шагов телефона работает только с этим разрешением.</string>
+    <string name="permission_notes">Уведомления</string>
+    <string name="permission_notes_text">Показывают шаги за сегодня, новые награды и вечернее напоминание.</string>
+    <string name="finish_reached">Вы на финише!</string>
+    <string name="finish_title">Финиш!</string>
+    <string name="finish_text">Шагов сегодня: %s. Цель достигнута.</string>
+    <string name="first_step">Сделайте первый шаг</string>
+    <string name="even">Вровень со вчерашним днём</string>
+    <string name="yesterday_by_now">Вчера к этому часу %s</string>
+    <string name="usually">Обычно %s</string>
+    <string name="race_tomorrow">Завтра здесь начнётся гонка с сегодняшним результатом</string>
+    <string name="change_goal">Изменить цель</string>
+    <string name="goal_suggestion">Судя по последним двум неделям, вам подойдёт цель %s шагов в день.</string>
+    <string name="take_goal">Поставить цель %s</string>
+    <string name="not_counting">Шаги не считаются</string>
+    <string name="no_sensor">В этом телефоне нет датчика движения, поэтому приложение не может считать шаги.</string>
+    <string name="counting_paused">Подсчёт приостановлен</string>
+    <string name="count_again">Считать снова</string>
+    <string name="hour_by_hour">По часам</string>
+    <string name="busiest_hour">Самое активное время %s</string>
+    <string name="no_hours_yet">Сегодня шагов пока нет</string>
+    <string name="start_walk">Начать прогулку</string>
+    <string name="walk_running">Прогулка идёт</string>
+    <string name="walk_paused">Прогулка на паузе</string>
+    <string name="walk_over">Прогулка завершена</string>
+    <string name="walk_too_short">Эта прогулка слишком короткая, чтобы её сохранить.</string>
+    <string name="close_walk">Закрыть без сохранения</string>
+    <string name="pause">Пауза</string>
+    <string name="finish">Завершить</string>
+    <string name="walks">Прогулки</string>
+    <string name="no_walks">Здесь появятся прогулки, которые вы начнёте сами.</string>
+    <string name="walk_card_title">Моя прогулка</string>
+    <string name="delete_walk">Удалить прогулку</string>
+    <string name="delete_walk_question">Удалить эту прогулку?</string>
+    <string name="delete_walk_text">Шаги останутся в счёте за день.</string>
+    <string name="steps_word">Шаги</string>
+    <string name="moving_time">Время</string>
+    <string name="distance">Расстояние</string>
+    <string name="pace">Темп</string>
+    <string name="cadence">Частота шагов</string>
+    <string name="calories">Калории</string>
+    <string name="week">Неделя</string>
+    <string name="month">Месяц</string>
+    <string name="year">Год</string>
+    <string name="earlier">Предыдущий период</string>
+    <string name="later_period">Следующий период</string>
+    <string name="per_day">в среднем за день</string>
+    <string name="nothing_to_compare">Пока не с чем сравнить</string>
+    <string name="same_as_before">Столько же, сколько в прошлый период</string>
+    <string name="more_than_week">На %d%% больше, чем неделей раньше</string>
+    <string name="less_than_week">На %d%% меньше, чем неделей раньше</string>
+    <string name="more_than_month">На %d%% больше, чем месяцем раньше</string>
+    <string name="less_than_month">На %d%% меньше, чем месяцем раньше</string>
+    <string name="more_than_year">На %d%% больше, чем годом раньше</string>
+    <string name="less_than_year">На %d%% меньше, чем годом раньше</string>
+    <string name="no_steps_here">За этот период шагов нет</string>
+    <string name="goal_line">Пунктир: цель %s шагов</string>
+    <string name="total_steps">Всего шагов</string>
+    <string name="active_time">Активное время</string>
+    <string name="days_finished">Дней с достигнутой целью</string>
+    <string name="of_days">%1$d из %2$d</string>
+    <string name="best_day">Лучший день</string>
+    <string name="distances_rounded">Расстояния приблизительные.</string>
+    <string name="tiles_in_place">Плиток на месте: %1$d из %2$d</string>
+    <string name="tile_in_place">На месте</string>
+    <string name="tile_missing">Ещё не получена</string>
+    <string name="tile_since">На месте с %s</string>
+    <string name="tile_day">шагов</string>
+    <string name="tile_total">всего</string>
+    <string name="tile_minutes">минут</string>
+    <string name="progress">%1$s из %2$s</string>
+    <string name="progress_percent">%1$s%% из %2$s%%</string>
+    <string name="progress_minutes">%1$s из %2$s минут</string>
+    <string name="progress_km">%1$s из %2$s км</string>
+    <string name="award_day">%s шагов за день</string>
+    <string name="award_total">Всего %s шагов</string>
+    <string name="award_first_walk">Первая прогулка</string>
+    <string name="award_walk_hour">Прогулка длиной в час</string>
+    <string name="award_early">1 000 шагов до 7 утра</string>
+    <string name="award_evening">1 000 шагов после 21 часа</string>
+    <string name="award_winner">Три дня подряд лучше предыдущего</string>
+    <string name="award_double">Две цели за один день</string>
+    <string name="award_km">Всего %s км</string>
+    <string name="guest">Гость</string>
+    <string name="guest_text">Создайте аккаунт, и шаги сохранятся, даже если вы смените телефон.</string>
+    <string name="guest_text_phone">Создайте аккаунт, и ваши шаги будут храниться под вашим именем, отдельно от других пользователей этого телефона.</string>
+    <string name="change_name">Изменить имя</string>
+    <string name="syncing">Сохраняем в облако…</string>
+    <string name="synced">Сохранено в облаке, %s</string>
+    <string name="not_synced">Ещё не в облаке</string>
+    <string name="sync_offline">Нет интернета. Сохраним позже.</string>
+    <string name="sync_failed">Не удалось сохранить в облако</string>
+    <string name="sync_now">Сохранить</string>
+    <string name="about_you">О вас</string>
+    <string name="counting">Подсчёт</string>
+    <string name="count_steps">Считать шаги</string>
+    <string name="count_steps_about">И когда приложение закрыто</string>
+    <string name="battery">Разрешить работу в фоне</string>
+    <string name="battery_about">Некоторые телефоны останавливают приложения ради экономии батареи. Найдите в списке Qadam и отключите экономию.</string>
+    <string name="add_widget">Добавить виджет</string>
+    <string name="cannot_open">На этом телефоне нет подходящего приложения</string>
+    <string name="reminders">Напоминания</string>
+    <string name="evening_reminder">Вечернее напоминание</string>
+    <string name="evening_reminder_about">Только если цель ещё не достигнута</string>
+    <string name="evening_reminder_daily">Раз в день, в выбранное вами время</string>
+    <string name="reminder_time">Время напоминания</string>
+    <string name="move_reminder">Напоминание двигаться</string>
+    <string name="move_reminder_about">С 10 до 20 часов, если за час меньше 250 шагов</string>
+    <string name="appearance">Вид и язык</string>
+    <string name="language">Язык</string>
+    <string name="theme">Оформление</string>
+    <string name="theme_system">Как в телефоне</string>
+    <string name="theme_light">Светлое</string>
+    <string name="theme_dark">Тёмное</string>
+    <string name="units">Единицы</string>
+    <string name="units_km">Километры</string>
+    <string name="units_miles">Мили</string>
+    <string name="data">Ваши данные</string>
+    <string name="export">Скачать данные</string>
+    <string name="export_about">Все дни в таблице CSV</string>
+    <string name="exported">Таблица сохранена</string>
+    <string name="not_exported">Не удалось сохранить таблицу</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="licences">Лицензии открытого ПО</string>
+    <string name="write_to_us">Написать нам</string>
+    <string name="contact_on_store">адрес на странице приложения в %s</string>
+    <string name="backup_android">Android может хранить копию данных приложения в вашем собственном аккаунте Google</string>
+    <string name="backup_iphone">iPhone может хранить копию данных приложения в вашем собственном iCloud</string>
+    <string name="sign_out">Выйти из аккаунта</string>
+    <string name="sign_out_question">Выйти из аккаунта?</string>
+    <string name="sign_out_text">Пока вы не войдёте снова, шаги не будут считаться. История останется в облаке и на этом телефоне.</string>
+    <string name="sign_out_text_phone">Пока вы не войдёте снова, шаги не будут считаться. История останется на этом телефоне.</string>
+    <string name="delete_account">Удалить аккаунт</string>
+    <string name="delete_account_question">Удалить аккаунт?</string>
+    <string name="delete_account_text">Аккаунт, все шаги, прогулки и награды будут удалены навсегда. Введите пароль, чтобы подтвердить.</string>
+    <string name="delete_with_google">Подтвердить через Google и удалить</string>
+    <string name="delete_everything">Удалить все данные</string>
+    <string name="delete_everything_question">Удалить все данные?</string>
+    <string name="delete_everything_text">Все шаги, прогулки и награды на этом телефоне будут удалены навсегда.</string>
+    <string name="version">Версия %s</string>
+    <string name="channel_steps">Шаги за сегодня</string>
+    <string name="channel_cheer">Цели и награды</string>
+    <string name="channel_remind">Напоминания</string>
+    <string name="move_title">Пора пройтись</string>
+    <string name="move_text">250 шагов хватит, чтобы размяться.</string>
+    <string name="remind_title">Цель на сегодня достигнута?</string>
+    <string name="remind_look">Откройте Qadam и посмотрите, сколько осталось до финиша.</string>
+    <string name="widget_about">Шаги за сегодня, вчерашний результат и цель</string>
+    <string name="widget_closed">Откройте приложение, чтобы начать подсчёт</string>
+    <string name="unit_km">км</string>
+    <string name="unit_mi">ми</string>
+    <string name="unit_cm">см</string>
+    <string name="unit_kg">кг</string>
+    <string name="unit_kcal">ккал</string>
+    <string name="unit_steps">шагов</string>
+    <string name="pace_unit">мин/%s</string>
+    <string name="cadence_unit">шагов/мин</string>
+    <string name="minutes">%d мин</string>
+    <string name="hours_minutes">%1$d ч %2$02d мин</string>
+
+    <string name="date_day_month">%1$d %2$s</string>
+    <string name="date_day_title">%1$s, %2$s</string>
+    <string name="date_full">%1$s %2$d\u00A0г.</string>
+    <string name="date_month">%1$s %2$d\u00A0г.</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <plurals name="steps">
+        <item quantity="one">%s шаг</item>
+        <item quantity="few">%s шага</item>
+        <item quantity="many">%s шагов</item>
+        <item quantity="other">%s шага</item>
+    </plurals>
+    <plurals name="steps_word">
+        <item quantity="one">шаг</item>
+        <item quantity="few">шага</item>
+        <item quantity="many">шагов</item>
+        <item quantity="other">шага</item>
+    </plurals>
+    <plurals name="of_steps">
+        <item quantity="one">из %s шага</item>
+        <item quantity="few">из %s шагов</item>
+        <item quantity="many">из %s шагов</item>
+        <item quantity="other">из %s шага</item>
+    </plurals>
+    <plurals name="to_finish">
+        <item quantity="one">До финиша %s шаг</item>
+        <item quantity="few">До финиша %s шага</item>
+        <item quantity="many">До финиша %s шагов</item>
+        <item quantity="other">До финиша %s шага</item>
+    </plurals>
+    <plurals name="ahead">
+        <item quantity="one">Вы на %s шаг впереди вчерашнего дня</item>
+        <item quantity="few">Вы на %s шага впереди вчерашнего дня</item>
+        <item quantity="many">Вы на %s шагов впереди вчерашнего дня</item>
+        <item quantity="other">Вы на %s шага впереди вчерашнего дня</item>
+    </plurals>
+    <plurals name="behind">
+        <item quantity="one">Вы на %s шаг позади вчерашнего дня</item>
+        <item quantity="few">Вы на %s шага позади вчерашнего дня</item>
+        <item quantity="many">Вы на %s шагов позади вчерашнего дня</item>
+        <item quantity="other">Вы на %s шага позади вчерашнего дня</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дня</item>
+    </plurals>
+    <plurals name="streak_spoken">
+        <item quantity="one">Цель достигнута %d день подряд</item>
+        <item quantity="few">Цель достигнута %d дня подряд</item>
+        <item quantity="many">Цель достигнута %d дней подряд</item>
+        <item quantity="other">Цель достигнута %d дня подряд</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">минута</item>
+        <item quantity="few">минуты</item>
+        <item quantity="many">минут</item>
+        <item quantity="other">минуты</item>
+    </plurals>
+    <plurals name="remind_text">
+        <item quantity="one">Хватит примерно %d минуты ходьбы.</item>
+        <item quantity="few">Хватит примерно %d минут ходьбы.</item>
+        <item quantity="many">Хватит примерно %d минут ходьбы.</item>
+        <item quantity="other">Хватит примерно %d минуты ходьбы.</item>
+    </plurals>
+    <plurals name="share_text">
+        <item quantity="one">Сегодня у меня %s шаг.</item>
+        <item quantity="few">Сегодня у меня %s шага.</item>
+        <item quantity="many">Сегодня у меня %s шагов.</item>
+        <item quantity="other">Сегодня у меня %s шага.</item>
+    </plurals>
+    <plurals name="share_walk_text">
+        <item quantity="one">Моя прогулка: %1$s шаг, %2$s.</item>
+        <item quantity="few">Моя прогулка: %1$s шага, %2$s.</item>
+        <item quantity="many">Моя прогулка: %1$s шагов, %2$s.</item>
+        <item quantity="other">Моя прогулка: %1$s шага, %2$s.</item>
+    </plurals>
+    <plurals name="new_tiles">
+        <item quantity="one">%d новая плитка!</item>
+        <item quantity="few">%d новые плитки!</item>
+        <item quantity="many">%d новых плиток!</item>
+        <item quantity="other">%d новой плитки!</item>
+    </plurals>
+    <plurals name="tile_streak">
+        <item quantity="one">день</item>
+        <item quantity="few">дня</item>
+        <item quantity="many">дней</item>
+        <item quantity="other">дня</item>
+    </plurals>
+    <plurals name="tile_walks">
+        <item quantity="one">прогулка</item>
+        <item quantity="few">прогулки</item>
+        <item quantity="many">прогулок</item>
+        <item quantity="other">прогулки</item>
+    </plurals>
+    <plurals name="award_streak">
+        <item quantity="one">%d день подряд на финише</item>
+        <item quantity="few">%d дня подряд на финише</item>
+        <item quantity="many">%d дней подряд на финише</item>
+        <item quantity="other">%d дня подряд на финише</item>
+    </plurals>
+    <plurals name="award_walks">
+        <item quantity="one">%d прогулка</item>
+        <item quantity="few">%d прогулки</item>
+        <item quantity="many">%d прогулок</item>
+        <item quantity="other">%d прогулки</item>
+    </plurals>
+
+    <string-array name="weekdays">
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+        <item>Вс</item>
+    </string-array>
+    <string-array name="months_short">
+        <item>Я</item>
+        <item>Ф</item>
+        <item>М</item>
+        <item>А</item>
+        <item>М</item>
+        <item>И</item>
+        <item>И</item>
+        <item>А</item>
+        <item>С</item>
+        <item>О</item>
+        <item>Н</item>
+        <item>Д</item>
+    </string-array>
+    <string-array name="weekday_names">
+        <item>понедельник</item>
+        <item>вторник</item>
+        <item>среда</item>
+        <item>четверг</item>
+        <item>пятница</item>
+        <item>суббота</item>
+        <item>воскресенье</item>
+    </string-array>
+    <!-- Alone, as in "December 2026". -->
+    <string-array name="month_names">
+        <item>январь</item>
+        <item>февраль</item>
+        <item>март</item>
+        <item>апрель</item>
+        <item>май</item>
+        <item>июнь</item>
+        <item>июль</item>
+        <item>август</item>
+        <item>сентябрь</item>
+        <item>октябрь</item>
+        <item>ноябрь</item>
+        <item>декабрь</item>
+    </string-array>
+    <!-- With a day, as in "December 27". -->
+    <string-array name="month_names_of">
+        <item>января</item>
+        <item>февраля</item>
+        <item>марта</item>
+        <item>апреля</item>
+        <item>мая</item>
+        <item>июня</item>
+        <item>июля</item>
+        <item>августа</item>
+        <item>сентября</item>
+        <item>октября</item>
+        <item>ноября</item>
+        <item>декабря</item>
+    </string-array>
+</resources>

@@ -1,0 +1,41 @@
+Bu yerda Qadam ilovasi qanday maʼlumotlardan foydalanishi, ular nima uchun kerakligi va ularni qanday oʻchirish mumkinligi yozilgan. Oxirgi oʻzgarish: 2026-yil 27-dekabr.
+
+# Ilova nimalardan foydalanadi
+
+Qadamlar. Qadamlar haqida telefonning harakat sensori xabar beradi. Ilova har bir soat va kundagi qadamlar sonini, kunlik maqsadingizni, oʻzingiz boshlagan yurishlarni (boshlanishi va tugashi, yurgan vaqtingiz, qadamlar) hamda olgan yutuqlaringizni saqlaydi.
+
+Boʻy va vazn. Ularni oʻzingiz kiritasiz. Ular faqat masofa va kaloriyani taxminiy hisoblash uchun kerak.
+
+Hisob. Ismingiz, email manzilingiz va parolingiz. Ular shu telefonda qoladi. Ilova parolning oʻzini emas, uning izini saqlaydi: bu izdan parolni oʻqib boʻlmaydi.
+
+Ilova joylashuv, kontaktlar, kamera, mikrofon va reklama identifikatoridan foydalanmaydi. Unda reklama ham, kuzatuv ham yoʻq.
+
+# Maʼlumotlar qayerda saqlanadi
+
+Faqat telefoningizda. Ilova serverga hech narsa yubormaydi.
+
+Telefon sozlamalarida zaxira nusxalash yoqilgan boʻlsa, {backup}.
+
+# Maʼlumotlarni yana kim oladi
+
+Hech kim. Bu maʼlumotlarni biz ham olmaymiz. Rasm yoki jadval ilovadan faqat oʻzingiz ulashganingizda yoki saqlaganingizda chiqadi.
+
+# Maʼlumotlarni qanday oʻchirish mumkin
+
+Profil boʻlimida “Hisobni oʻchirish”: hisob va uning barcha maʼlumotlari telefondan darhol oʻchiriladi. Mehmon oʻsha yerda “Barcha maʼlumotni oʻchirish” tugmasini topadi. Ilovani telefondan oʻchirish ham maʼlumotlarni oʻchiradi. Hisobdan chiqish hech narsani oʻchirmaydi.
+
+# Ruxsatlar
+
+Jismoniy faollik (iPhone’da Motion & Fitness): bu ruxsatsiz telefon ilovaga qadam sanashga yoʻl qoʻymaydi. Bildirishnomalar: bugungi qadamlar, yangi yutuqlar va eslatmalarni koʻrsatadi. Ikkala ruxsatni telefon sozlamalaridan qaytarib olishingiz mumkin.
+
+# Bolalar
+
+Ilova 13 yoshgacha boʻlgan bolalar uchun moʻljallanmagan va biz ularning maʼlumotlarini ataylab yigʻmaymiz.
+
+# Oʻzgarishlar
+
+Siyosat oʻzgarsa, yangi matn shu yerda yangi sana bilan chiqadi.
+
+# Aloqa
+
+Maʼlumotlaringiz haqidagi savollar uchun: {contact}.

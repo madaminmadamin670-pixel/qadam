@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qadam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/lapis</item>
+        <item name="android:colorPrimary">@color/lapis</item>
+        <item name="android:colorAccent">@color/tile</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/lapis</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launcher_front</item>
+    </style>
+</resources>

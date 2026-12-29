@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(../../../app/src/main/res/font/fira_extrabold.ttf);font-weight:800}
+@font-face{font-family:O;src:url(../../../app/src/main/res/font/onest.ttf);font-weight:400 700}
+body{margin:0;width:1080px;height:1920px;background:#2340b8;color:#f8faff;position:relative;overflow:hidden}
+h1{position:absolute;left:128px;right:60px;top:0;height:348px;margin:0;display:flex;align-items:center;font:800 124px/.96 F;letter-spacing:-1px;text-wrap:balance}
+#ring{position:absolute;inset:0}
+#phone{position:absolute;left:116px;top:364px;width:824px;padding:12px;background:#0b1022;border-radius:62px;box-shadow:0 0 0 3px #19308f}
+#glass{border-radius:50px;overflow:hidden}
+#bar{height:62px;display:flex;align-items:center;justify-content:space-between;padding:6px 38px 0 42px;box-sizing:border-box;font:600 27px O;position:relative}
+#bar i{position:absolute;left:50%;top:18px;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:#0b1022}
+#glass img{display:block;width:824px}
+</style>
+<svg id="ring" width="1080" height="1920"></svg>
+<h1></h1>
+<div id="phone"><div id="glass"><div id="bar"><span></span><i></i>
+<svg width="46" height="24" viewBox="0 0 46 24" fill="none" stroke="currentColor" stroke-width="3"><rect x="2" y="3" width="36" height="18" rx="5"/><path d="M42 9v6" stroke-linecap="round" stroke-width="4"/><rect x="6.500" y="7.500" width="20" height="9" rx="1.500" fill="currentColor" stroke="none"/></svg>
+</div><img></div></div>
+<script src="ring.js"></script>
+<script>
+/* The ring behind the phone fills up from picture to picture and is gold on the last one. */
+async function fill({text,time,picture,number,last}){
+  document.querySelector('h1').textContent=text;document.querySelector('#bar span').textContent=time;
+  const img=document.querySelector('img');img.src=picture;await img.decode();
+  const c=Object.assign(document.createElement('canvas'),{width:1,height:1}).getContext('2d');c.drawImage(img,0,0,1,1,0,0,1,1);
+  const [r,g,b]=c.getImageData(0,0,1,1).data;
+  document.getElementById('bar').style.cssText=`background:rgb(${r},${g},${b});color:${r*.3+g*.59+b*.11>140?'#131a33':'#f8faff'}`;
+  document.getElementById('ring').innerHTML=ring(540,1090,1500,number/last,null,null);await document.fonts.ready;
+}
+</script>
