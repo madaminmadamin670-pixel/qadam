@@ -1,0 +1,11 @@
+1181:Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html
+1182-
+1183-MkDir /Users/runner/work/qadam/qadam/build/xcode/Build/Intermediates.noindex/Qadam.build/Debug-iphonesimulator/Qadam.build/assetcatalog_output/unthinned (in target 'Qadam' from project 'Qadam')
+1184-    cd /Users/runner/work/qadam/qadam/iosApp
+1185-    /bin/mkdir -p /Users/runner/work/qadam/qadam/build/xcode/Build/Intermediates.noindex/Qadam.build/Debug-iphonesimulator/Qadam.build/assetcatalog_output/unthinned
+--
+1481:ld: warning: object file (/Users/runner/work/qadam/qadam/shared/build/xcode-frameworks/Debug/iphonesimulator26.2/Shared.framework/Shared[1902](libicu.icudtl_dat.o)) was built for newer 'iOS-simulator' version (18.5) than being linked (16.0)
+1482-
+1483-ConstructStubExecutorLinkFileList /Users/runner/work/qadam/qadam/build/xcode/Build/Intermediates.noindex/Qadam.build/Debug-iphonesimulator/Qadam.build/Qadam-ExecutorLinkFileList-normal-arm64.txt (in target 'Qadam' from project 'Qadam')
+1484-    cd /Users/runner/work/qadam/qadam/iosApp
+1485-    construct-stub-executor-link-file-list /Users/runner/work/qadam/qadam/build/xcode/Build/Products/Debug-iphonesimulator/Qadam.app/Qadam.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/qadam/qadam/build/xcode/Build/Intermediates.noindex/Qadam.build/Debug-iphonesimulator/Qadam.build/Qadam-ExecutorLinkFileList-normal-arm64.txt
