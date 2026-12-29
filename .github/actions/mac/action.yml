@@ -1,0 +1,16 @@
+name: Mac
+description: JDK, caches and memory for the Kotlin compiler
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@v6
+      with:
+        distribution: temurin
+        java-version: '21'
+        cache: gradle
+    - uses: actions/cache@v6
+      with:
+        path: ~/.konan
+        key: konan-${{ runner.arch }}-${{ hashFiles('gradle/libs.versions.toml') }}
+    - shell: sh
+      run: mkdir -p ~/.gradle && echo 'org.gradle.jvmargs=-Xmx5g -Dfile.encoding=UTF-8' >> ~/.gradle/gradle.properties
