@@ -40,9 +40,9 @@ Kodni Windows va Linux'da yozib, tekshirsa bo'ladi, lekin iPhone ilovasini faqat
 
 1. Loyihani GitHub'ga yuklang (private repo ham bo'ladi).
 2. **Actions → iPhone → Run workflow**. `main` ga push qilinganda ham o'zi ishga tushadi.
-3. Tugagach, `natija` branch'idan `Qadam.ipa` ni oling. `rasmlar` branch'ida har sahifaning simulyatordagi surati bo'ladi. Xato bo'lsa, sababi o'sha branch'ning `logs/` papkasida.
+3. Tugagach, `natija` branch'idan `Qadam.ipa` ni oling. Alohida **Simulyator** workflow'i ilovani simulyatorda ochadi va har sahifaning suratini `rasmlar` branch'iga qo'yadi. Xato bo'lsa, sababi o'sha branch'ning `logs/` papkasida.
 
-`.ipa` Intel Mac'da yig'iladi, chunki GitHub uni darhol ajratadi. Simulyatorga Apple silicon Mac kerak, uning navbati uzoq bo'lishi mumkin.
+GitHub'da Mac'lar navbati uzoq bo'lsa, workflow'dagi `runs-on` ni almashtirib ko'ring: `.ipa` ga istalgan Mac to'g'ri keladi, simulyatorga esa Apple silicon kerak.
 
 Private repo'da Mac daqiqalari GitHub'ning bepul limitini taxminan 10 barobar tez sarflaydi (oyiga ~200 daqiqa), public repo'da bepul.
 

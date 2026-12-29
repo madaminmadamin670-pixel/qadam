@@ -22,13 +22,16 @@ picture() { # name, language, and what else the app is started with
   lang=$2
   shift 2
   xcrun simctl launch --terminate-running-process "$phone" $id "$@" -AppleLanguages "($lang)" >/dev/null
-  sleep 10
+  sleep $pause
   xcrun simctl io "$phone" screenshot "$out/$name.png" >/dev/null 2>&1
 }
 
 xcrun simctl uninstall "$phone" $id 2>/dev/null || true
 xcrun simctl install "$phone" "$app"
+# The first start takes longest.
+pause=30
 picture first uz
+pause=10
 for page in today stats awards profile; do picture "uz-$page" uz -demo $page; done
 xcrun simctl ui "$phone" appearance dark
 for page in today stats; do picture "ru-dark-$page" ru -demo $page; done

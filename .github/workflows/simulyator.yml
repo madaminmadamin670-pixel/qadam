@@ -1,0 +1,40 @@
+# Ilovani iPhone simulyatorida ochib, har sahifani suratga oladi. Rasmlar "rasmlar" branch'iga tushadi.
+# Xato bo'lsa, sababi o'sha branch'ning logs/ papkasida.
+name: Simulyator
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['iosApp/**', 'shared/**', 'core/**', 'buildSrc/**', 'gradle/**', 'gradle.properties', 'app/src/main/res/**', '.github/actions/**', '.github/workflows/simulyator.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: simulyator
+  cancel-in-progress: true
+
+jobs:
+  rasmlar:
+    # The simulator needs Apple silicon, because Compose is no longer made for the Intel one.
+    # Machines with macOS 15 are given out sooner than those with macOS 26, and they have Xcode 26 as well.
+    runs-on: macos-15
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/mac
+      - name: Build for the simulator
+        run: sh iosApp/xcode.sh simulator -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 17' build
+      - name: Pictures of every page
+        run: PHONE='iPhone 17' sh iosApp/pictures.sh build/xcode/Build/Products/Debug-iphonesimulator/Qadam.app rasmlar
+      - name: Tests
+        run: mkdir -p build/logs && sh ./gradlew :core:iosSimulatorArm64Test > build/logs/tests.log 2>&1 || { tail -60 build/logs/tests.log; exit 1; }
+      - name: Keep the results
+        if: success() || failure()
+        env:
+          TOKEN: ${{ github.token }}
+          STATE: ${{ job.status }}
+        run: sh iosApp/results.sh rasmlar
