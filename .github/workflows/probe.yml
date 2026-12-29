@@ -1,0 +1,14 @@
+name: Sinov
+on:
+  push:
+    branches: [sinov]
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        on: [ubuntu-latest, macos-latest, macos-26, macos-15]
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 3
+    steps:
+      - run: sw_vers 2>/dev/null; ls -d /Applications/Xcode*.app 2>/dev/null; uname -m
