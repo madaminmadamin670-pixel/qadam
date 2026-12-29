@@ -50,7 +50,7 @@ Mac bor bo'lsa, `iosApp/Qadam.xcodeproj` ni Xcode 26'da ochib Run bosing (JDK 21
 
 ### Telefonga o'rnatish (bepul, sinash uchun)
 
-1. Windows'ga [Sideloadly](https://sideloadly.io) o'rnating, iPhone'ni kabel bilan ulang.
+1. Windows'ga Apple saytidagi iTunes va iCloud'ni o'rnating (Microsoft Store'dagisi to'g'ri kelmaydi, bo'lsa avval o'chiring), keyin [Sideloadly](https://sideloadly.io) ni. iPhone'ni kabel bilan ulab, **Trust** ni bosing.
 2. `Qadam.ipa` ni tortib tashlang, Apple ID bilan kiring. Buning uchun **alohida Apple ID** oching: asosiy parolingizni begona dasturga bermang.
 3. iPhone'da **Settings → Privacy & Security → Developer Mode** ni yoqing, **Settings → General → VPN & Device Management** da sertifikatga ishonch bildiring.
 
